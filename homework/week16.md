@@ -1,6 +1,6 @@
 # week16
 
-> **定理 2.2 (格林公式)**
+> **定理 2.2 (Green 公式)**
 > 
 > 设 $L$ 为逐段光滑的简单闭曲线, 所围区域为 $D$, $P,Q$ 在 $D$ 上有一阶连续偏导数. 则 $\oint_{L^+}P\,\mathrm{d}x+Q\,\mathrm{d}y=\iint_D\left(\frac{\partial{}Q}{\partial{}x}-\frac{\partial{}P}{\partial{}y}\right)\mathrm{d}x\mathrm{d}y$.
 
@@ -16,7 +16,7 @@
 > 
 > 设 $S$ 为空间闭区域 $\Omega$ 的边界曲面外侧, $P,Q,R$ 在 $\Omega$ 上有一阶连续偏导数. 则 $\oiint_SP\,\mathrm{d}y\mathrm{d}z+Q\,\mathrm{d}z\mathrm{d}x+R\,\mathrm{d}x\mathrm{d}y=\iiint_\Omega\left(\frac{\partial{}P}{\partial{}x}+\frac{\partial{}Q}{\partial{}y}+\frac{\partial{}R}{\partial{}z}\right)\mathrm{d}V$.
 
-> **定理 4.2 (斯托克斯公式)**
+> **定理 4.2 (Stokes 公式)**
 > 
 > 设 $S$ 为分片光滑的双侧曲面, 边界 $L$ 为分段光滑闭曲线, $L$ 的定向与 $S$ 的法向量构成右手系. 则 $\oint_{L^+}P\,\mathrm{d}x+Q\,\mathrm{d}y+R\,\mathrm{d}z=\iint_{S^+}\left(\frac{\partial{}R}{\partial{}y}-\frac{\partial{}Q}{\partial{}z}\right)\mathrm{d}y\mathrm{d}z+\left(\frac{\partial{}P}{\partial{}z}-\frac{\partial{}R}{\partial{}x}\right)\mathrm{d}z\mathrm{d}x+\left(\frac{\partial{}Q}{\partial{}x}-\frac{\partial{}P}{\partial{}y}\right)\mathrm{d}x\mathrm{d}y$.
 
@@ -40,7 +40,7 @@ $\blacksquare$
 
 ### 解答 9.2-6
 
-在 $L_r$ 上分母为 $r^2$. 由**定理 2.2 (格林公式)** 的推论, $\oint{}x\,\mathrm{d}y-y\,\mathrm{d}x=2m\left(D\right)$. 椭圆面积 $m\left(D\right)=\frac{\pi{}r^2}{AB}$. 故原式 $=\frac{2\pi}{AB}$.
+在 $L_r$ 上分母为 $r^2$. 由**定理 2.2 (Green 公式)** 的推论, $\oint{}x\,\mathrm{d}y-y\,\mathrm{d}x=2m\left(D\right)$. 椭圆面积 $m\left(D\right)=\frac{\pi{}r^2}{AB}$. 故原式 $=\frac{2\pi}{AB}$.
 
 $\blacksquare$
 
@@ -50,7 +50,7 @@ $\blacksquare$
 
 ### 解答 9.2-7
 
-在 $\left(x,y\right)\ne\left(0,0\right)$ 处, $\frac{\partial{}Q}{\partial{}x}=\frac{\partial{}P}{\partial{}y}$. 取充分小的椭圆 $L_r$ 含于 $\Gamma$ 内部, 在复连通区域上应用**定理 2.2 (格林公式)**, 得 $\oint_{\Gamma^+}=\oint_{L_r^+}$. 由 9.2-6, $=\frac{2\pi}{AB}$.
+在 $\left(x,y\right)\ne\left(0,0\right)$ 处, $\frac{\partial{}Q}{\partial{}x}=\frac{\partial{}P}{\partial{}y}$. 取充分小的椭圆 $L_r$ 含于 $\Gamma$ 内部, 在复连通区域上应用**定理 2.2 (Green 公式)**, 得 $\oint_{\Gamma^+}=\oint_{L_r^+}$. 由 9.2-6, $=\frac{2\pi}{AB}$.
 
 $\blacksquare$
 
@@ -194,6 +194,6 @@ $\blacksquare$
 
 ### 解答 9.4-7
 
-旋度 $\nabla\times\boldsymbol{F}=\left(0,-z,-y\right)$. 取曲面 $S$ 为平面 $y=z$ 上的区域. 由**定理 4.2 (斯托克斯公式)**, 因 $z=y$, 被积表达式为 $0$. 故 $\oint_{L^+}=0$.
+旋度 $\nabla\times\boldsymbol{F}=\left(0,-z,-y\right)$. 取曲面 $S$ 为平面 $y=z$ 上的区域. 由**定理 4.2 (Stokes 公式)**, 因 $z=y$, 被积表达式为 $0$. 故 $\oint_{L^+}=0$.
 
 $\blacksquare$

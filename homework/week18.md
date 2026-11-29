@@ -16,11 +16,11 @@
 > 
 > 设 $\sum{}a_n$ 与 $\sum{}b_n$ 为正项级数, 且 $\lim_{n\to\infty}\frac{a_n}{b_n}=l$. 当 $0<{}l<+\infty$ 时两级数同敛散.
 
-> **定理 3.2 (狄利克雷判别法)**
+> **定理 3.2 (Dirichlet 判别法)**
 > 
 > 设 $\left\{b_n\right\}$ 单调趋于零, 且 $\sum{}a_n$ 的部分和序列有界, 则 $\sum{}a_nb_n$ 收敛.
 
-> **定理 3.3 (阿贝尔判别法)**
+> **定理 3.3 (Abel 判别法)**
 > 
 > 设 $\left\{b_n\right\}$ 单调有界, 且 $\sum{}a_n$ 收敛, 则 $\sum{}a_nb_n$ 收敛.
 
@@ -68,17 +68,17 @@ $\blacksquare$
 
 (1) $p>1$ 时, $\left|\frac{\cos{}nx}{n^p}\right|\le\frac1{n^p}$, 由**定理 2.2 (比较判别法)** 及 $p$ 级数收敛, 原级数绝对收敛.
 
-(2) $0<{}p\le1$ 时, 由 $\left|\cos{}nx\right|\ge\cos^2nx=\frac{1+\cos2nx}{2}$, 得 $\frac{\left|\cos{}nx\right|}{n^p}\ge\frac1{2n^p}+\frac{\cos2nx}{2n^p}$. 因 $\sum\frac1{n^p}$ 发散, 故原级数不绝对收敛. 又 $\sum\cos{}nx$ 部分和有界, $\frac1{n^p}$ 单调趋于零, 由**定理 3.2 (狄利克雷判别法)**, 原级数收敛. 故条件收敛.
+(2) $0<{}p\le1$ 时, 由 $\left|\cos{}nx\right|\ge\cos^2nx=\frac{1+\cos2nx}{2}$, 得 $\frac{\left|\cos{}nx\right|}{n^p}\ge\frac1{2n^p}+\frac{\cos2nx}{2n^p}$. 因 $\sum\frac1{n^p}$ 发散, 故原级数不绝对收敛. 又 $\sum\cos{}nx$ 部分和有界, $\frac1{n^p}$ 单调趋于零, 由**定理 3.2 (Dirichlet 判别法)**, 原级数收敛. 故条件收敛.
 
 $\blacksquare$
 
 ## 10.3-4
 
-证明狄利克雷级数 $\sum\frac{a_n}{n^x}$ 的收敛域为半无限区间.
+证明 Dirichlet 级数 $\sum\frac{a_n}{n^x}$ 的收敛域为半无限区间.
 
 ### 解答 10.3-4
 
-若 $\sum\frac{a_n}{n^{x_0}}$ 收敛且 $x>x_0$, 则 $\frac{a_n}{n^x}=\frac{a_n}{n^{x_0}}\cdot\frac1{n^{x-x_0}}$, 其中 $\frac1{n^{x-x_0}}$ 单调有界. 由**定理 3.3 (阿贝尔判别法)**, $\sum\frac{a_n}{n^x}$ 收敛. 发散情形同理反证.
+若 $\sum\frac{a_n}{n^{x_0}}$ 收敛且 $x>x_0$, 则 $\frac{a_n}{n^x}=\frac{a_n}{n^{x_0}}\cdot\frac1{n^{x-x_0}}$, 其中 $\frac1{n^{x-x_0}}$ 单调有界. 由**定理 3.3 (Abel 判别法)**, $\sum\frac{a_n}{n^x}$ 收敛. 发散情形同理反证.
 
 $\blacksquare$
 

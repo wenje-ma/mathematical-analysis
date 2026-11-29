@@ -288,7 +288,7 @@ $$
 
 因 $f\left(c\right)=c$, 由归纳法易得 $f_n\left(c\right)=c$ ($n=1$ 时即 $f\left(c\right)=c$; 若 $f_n\left(c\right)=c$, 则 $f_{n+1}\left(c\right)=f\left(f_n\left(c\right)\right)=f\left(c\right)=c$).
 
-对任意 $x\in\left[a,b\right]$, 反复应用题设的利普希茨条件:
+对任意 $x\in\left[a,b\right]$, 反复应用题设的 Lipschitz 条件:
 
 $$
 \left|f_n\left(x\right)-c\right|=\left|f_n\left(x\right)-f_n\left(c\right)\right|\le{}k\left|f_{n-1}\left(x\right)-f_{n-1}\left(c\right)\right|\le\cdots\le{}k^n\left|x-c\right|.

@@ -1,6 +1,6 @@
 # week9
 
-> **定理 1.3 (拉格朗日中值定理)**
+> **定理 1.3 (Lagrange 中值定理)**
 > 
 > 设 $y=f\left(x\right)$ 在 $\left[a,b\right]$ 上连续, 在 $\left(a,b\right)$ 内可导. 则存在 $c\in\left(a,b\right)$, 使得 $f'\left(c\right)=\frac{f\left(b\right)-f\left(a\right)}{b-a}$.
 
@@ -118,7 +118,7 @@ $\blacksquare$
 
 因 $f$ 为凸函数, 由**定理 5.1 (凸函数的二阶导数判别)**, $f''\left(x\right)\ge0$, 故 $f'\left(x\right)$ 为递增函数.
 
-反证: 假定存在 $x_0$ 使得 $f'\left(x_0\right)\ne0$. 若 $f'\left(x_0\right)>0$, 因 $f'$ 递增, 当 $x>x_0$ 时 $f'\left(x\right)\ge{}f'\left(x_0\right)>0$. 由**定理 1.3 (拉格朗日中值定理)**,
+反证: 假定存在 $x_0$ 使得 $f'\left(x_0\right)\ne0$. 若 $f'\left(x_0\right)>0$, 因 $f'$ 递增, 当 $x>x_0$ 时 $f'\left(x\right)\ge{}f'\left(x_0\right)>0$. 由**定理 1.3 (Lagrange 中值定理)**,
 
 $$
 f\left(x\right)=f\left(x_0\right)+f'\left(\xi\right)\left(x-x_0\right)\ge{}f\left(x_0\right)+f'\left(x_0\right)\left(x-x_0\right)\to+\infty,

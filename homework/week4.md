@@ -80,7 +80,7 @@ $\blacksquare$
 
 ## 1.6-10
 
-设 $y=D\left(x\right)$ 为狄利克雷函数. 证明: 对于任意一点 $a\in\mathbb{R}$, 极限 $\lim_{x\to{}a}D\left(x\right)$ 不存在.
+设 $y=D\left(x\right)$ 为 Dirichlet 函数. 证明: 对于任意一点 $a\in\mathbb{R}$, 极限 $\lim_{x\to{}a}D\left(x\right)$ 不存在.
 
 ### 解答 1.6-10
 

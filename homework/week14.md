@@ -10,7 +10,7 @@
 
 > **定理 3.1 (二重积分的变量替换公式)**
 > 
-> 设 $f$ 在 $D$ 上连续, 变换 $F:\left(u,v\right)\mapsto\left(x\left(u,v\right),y\left(u,v\right)\right)$ 是 $G$ 到 $D$ 的一一映射, 雅可比行列式 $J\left(u,v\right)\ne0$. 则 $\iint_Df\,\mathrm{d}x\mathrm{d}y=\iint_Gf\left(x\left(u,v\right),y\left(u,v\right)\right)\left|J\left(u,v\right)\right|\,\mathrm{d}u\mathrm{d}v$.
+> 设 $f$ 在 $D$ 上连续, 变换 $F:\left(u,v\right)\mapsto\left(x\left(u,v\right),y\left(u,v\right)\right)$ 是 $G$ 到 $D$ 的一一映射, Jacobi 行列式 $J\left(u,v\right)\ne0$. 则 $\iint_Df\,\mathrm{d}x\mathrm{d}y=\iint_Gf\left(x\left(u,v\right),y\left(u,v\right)\right)\left|J\left(u,v\right)\right|\,\mathrm{d}u\mathrm{d}v$.
 
 > **定理 4.2 (三重积分的穿线法)**
 > 
@@ -104,7 +104,7 @@ $\blacksquare$
 
 (3) $\iint_D\left(x^2+y^2\right)\,\mathrm{d}x\mathrm{d}y$, $D=\left\{\left(x^2+y^2\right)^2\le{}a^2\left(x^2-y^2\right)\right\}$;
 
-(4) $\iint_Dx\,\mathrm{d}x\mathrm{d}y$, $D$ 为阿基米德螺线 $r=\theta$ 与 $\theta=\pi$ 所围区域.
+(4) $\iint_Dx\,\mathrm{d}x\mathrm{d}y$, $D$ 为 Archimedes 螺线 $r=\theta$ 与 $\theta=\pi$ 所围区域.
 
 ### 解答 8.2-7
 
@@ -144,7 +144,7 @@ $\blacksquare$
 
 ### 解答 8.3-1
 
-令 $u=xy$, $v=y/x$. 则 $G=\left\{\left(u,v\right):1\le{}u\le9,1\le{}v\le4\right\}$. 逆变换 $x=\sqrt{u/v}$, $y=\sqrt{uv}$. 雅可比行列式 $\left|J\right|=\frac1{2v}$. 被积函数 $\sqrt{v}+\sqrt{u}$. 由**定理 3.1 (二重积分的变量替换公式)**,
+令 $u=xy$, $v=y/x$. 则 $G=\left\{\left(u,v\right):1\le{}u\le9,1\le{}v\le4\right\}$. 逆变换 $x=\sqrt{u/v}$, $y=\sqrt{uv}$. Jacobi 行列式 $\left|J\right|=\frac1{2v}$. 被积函数 $\sqrt{v}+\sqrt{u}$. 由**定理 3.1 (二重积分的变量替换公式)**,
 
 $$
 \iint_D\left(\sqrt{y/x}+\sqrt{xy}\right)=8+\frac{52}{3}\ln2.
@@ -158,7 +158,7 @@ $\blacksquare$
 
 ### 解答 8.3-4
 
-令 $u=y/x^2$, $v=x/y^2$. 则 $G=\left[4,9\right]\times\left[4,9\right]$. 逆变换 $x=u^{-2/3}v^{-1/3}$, $y=u^{-1/3}v^{-2/3}$. 雅可比行列式 $\left|J\right|=\frac1{3u^2v^2}$. 由**定理 3.1 (二重积分的变量替换公式)**,
+令 $u=y/x^2$, $v=x/y^2$. 则 $G=\left[4,9\right]\times\left[4,9\right]$. 逆变换 $x=u^{-2/3}v^{-1/3}$, $y=u^{-1/3}v^{-2/3}$. Jacobi 行列式 $\left|J\right|=\frac1{3u^2v^2}$. 由**定理 3.1 (二重积分的变量替换公式)**,
 
 $$
 \iint_D\left(x+y\right)=\frac3{10}\left(9^{-5/3}-4^{-5/3}\right)\left(9^{-4/3}-4^{-4/3}\right).
@@ -172,7 +172,7 @@ $\blacksquare$
 
 ### 解答 8.3-6
 
-作广义极坐标变换 $x=ar\cos\theta$, $y=br\sin\theta$. 雅可比行列式 $\left|J\right|=abr$. 代入曲线方程得 $r^2=\frac{ab\sin2\theta}{2c^2}$. 由 $\sin2\theta\ge0$, $\theta\in\left[0,\pi/2\right]\cup\left[\pi,3\pi/2\right]$. 由**定理 3.1 (二重积分的变量替换公式)**,
+作广义极坐标变换 $x=ar\cos\theta$, $y=br\sin\theta$. Jacobi 行列式 $\left|J\right|=abr$. 代入曲线方程得 $r^2=\frac{ab\sin2\theta}{2c^2}$. 由 $\sin2\theta\ge0$, $\theta\in\left[0,\pi/2\right]\cup\left[\pi,3\pi/2\right]$. 由**定理 3.1 (二重积分的变量替换公式)**,
 
 $$
 m\left(D\right)=\frac{a^2b^2}{2c^2}.

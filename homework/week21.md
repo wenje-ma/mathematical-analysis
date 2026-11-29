@@ -1,6 +1,6 @@
 # week21
 
-> **定理 1.1 (柯西收敛原理)**
+> **定理 1.1 (Cauchy 收敛原理)**
 > 
 > $\int_a^{+\infty}f\left(x\right)\mathrm{d}x$ 收敛的充要条件是: 对任意 $\varepsilon>0$, 存在 $X>0$, 使 $\left|\int_{A'}^{A''}f\left(x\right)\mathrm{d}x\right|<\varepsilon$ ($A',A''>X$).
 
@@ -8,15 +8,15 @@
 > 
 > 若 $0\le{}f\left(x\right)\le{}g\left(x\right)$ ($x\ge{}X_0$), 则 $\int{}g$ 收敛蕴含 $\int{}f$ 收敛, $\int{}f$ 发散蕴含 $\int{}g$ 发散.
 
-> **定理 1.6 (狄利克雷判别法)**
+> **定理 1.6 (Dirichlet 判别法)**
 > 
 > 若 $f\left(x\right)$ 单调趋于零, 且 $\int_a^Ag\left(x\right)\mathrm{d}x$ 对任意 $A$ 有界, 则 $\int_a^{+\infty}f\left(x\right)g\left(x\right)\mathrm{d}x$ 收敛.
 
-> **定理 3.2 (收敛半径的柯西公式)**
+> **定理 3.2 (收敛半径的 Cauchy 公式)**
 > 
 > 幂级数 $\sum{}a_nx^n$ 的收敛半径 $R$ 满足 $\frac1R=\limsup_{n\to\infty}\sqrt[n]{\left|a_n\right|}$.
 
-> **定理 3.3 (收敛半径的达朗贝尔公式)**
+> **定理 3.3 (收敛半径的 d'Alembert 公式)**
 > 
 > 若 $a_n\ne0$ 且 $\lim_{n\to\infty}\left|\frac{a_n}{a_{n+1}}\right|=R$, 则收敛半径为 $R$.
 
@@ -24,7 +24,7 @@
 > 
 > 幂级数在收敛区间内部的任意闭区间上一致收敛, 因而可逐项求导与逐项积分, 且收敛半径不变.
 
-> **定理 4.1 (泰勒级数)**
+> **定理 4.1 (Taylor 级数)**
 > 
 > 若 $f\left(x\right)$ 可展开为幂级数 $\sum{}a_n\left(x-x_0\right)^n$, 则 $a_n=\frac{f^{\left(n\right)}\left(x_0\right)}{n!}$, 展开唯一.
 
@@ -96,9 +96,9 @@ $\blacksquare$
 
 (1) $p>1$: 由 $\left|\frac{\sin{}x}{x^p}\right|\le\frac1{x^p}$ 及**例 1.2 (p-积分)** 与**定理 1.3 (比较判别法)**, 绝对收敛.
 
-(2) $0<{}p\le1$: 由**定理 1.6 (狄利克雷判别法)**, 收敛. 又 $\frac{\left|\sin{}x\right|}{x^p}\ge\frac1{2x^p}-\frac{\cos2x}{2x^p}$, 其中 $\int\frac1{x^p}$ 发散, $\int\frac{\cos2x}{x^p}$ 收敛, 故不绝对收敛. 条件收敛.
+(2) $0<{}p\le1$: 由**定理 1.6 (Dirichlet 判别法)**, 收敛. 又 $\frac{\left|\sin{}x\right|}{x^p}\ge\frac1{2x^p}-\frac{\cos2x}{2x^p}$, 其中 $\int\frac1{x^p}$ 发散, $\int\frac{\cos2x}{x^p}$ 收敛, 故不绝对收敛. 条件收敛.
 
-(3) $p\le0$: 由**定理 1.1 (柯西收敛原理)**, 发散.
+(3) $p\le0$: 由**定理 1.1 (Cauchy 收敛原理)**, 发散.
 
 $\blacksquare$
 
@@ -108,7 +108,7 @@ $\blacksquare$
 
 ### 解答 12.1-2-3
 
-由**定理 1.6 (狄利克雷判别法)**, 收敛. 又 $\frac{\sqrt{x}\left|\cos{}x\right|}{x+3}\ge\frac1{8\sqrt{x}}+\frac{\cos2x}{8\sqrt{x}}$, 其中 $\int\frac1{\sqrt{x}}$ 发散, 故不绝对收敛. 条件收敛.
+由**定理 1.6 (Dirichlet 判别法)**, 收敛. 又 $\frac{\sqrt{x}\left|\cos{}x\right|}{x+3}\ge\frac1{8\sqrt{x}}+\frac{\cos2x}{8\sqrt{x}}$, 其中 $\int\frac1{\sqrt{x}}$ 发散, 故不绝对收敛. 条件收敛.
 
 $\blacksquare$
 
@@ -118,7 +118,7 @@ $\blacksquare$
 
 ### 解答 12.1-2-5
 
-代换 $t=x^2$ 得 $\frac12\int_1^{+\infty}\frac{\sin{}t}{\sqrt{t}}\mathrm{d}t$. 由**定理 1.6 (狄利克雷判别法)**, 收敛. 同理不绝对收敛. 条件收敛.
+代换 $t=x^2$ 得 $\frac12\int_1^{+\infty}\frac{\sin{}t}{\sqrt{t}}\mathrm{d}t$. 由**定理 1.6 (Dirichlet 判别法)**, 收敛. 同理不绝对收敛. 条件收敛.
 
 $\blacksquare$
 

@@ -252,7 +252,7 @@ $\blacksquare$
 
 ## 5.1-6
 
-设 $y=D\left(x\right)$ 为狄利克雷函数, 即 $D\left(x\right)=0$ ($x$ 为无理数), $D\left(x\right)=1$ ($x$ 为有理数). 证明: $D\left(x\right)$ 在任意区间中的振幅为 $1$, 且在每一点的振幅为 $1$.
+设 $y=D\left(x\right)$ 为 Dirichlet 函数, 即 $D\left(x\right)=0$ ($x$ 为无理数), $D\left(x\right)=1$ ($x$ 为有理数). 证明: $D\left(x\right)$ 在任意区间中的振幅为 $1$, 且在每一点的振幅为 $1$.
 
 ### 解答 5.1-6
 

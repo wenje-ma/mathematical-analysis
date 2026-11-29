@@ -1,14 +1,14 @@
 # week7
 
-> **定理 1.1 (费马定理)**
+> **定理 1.1 (Fermat 定理)**
 > 
 > 设 $f\left(x\right)$ 在一点 $a$ 附近有定义, 且在 $a$ 点可微. 若 $a$ 点为 $y=f\left(x\right)$ 的极值点, 则 $f'\left(a\right)=0$.
 
-> **定理 1.2 (罗尔定理)**
+> **定理 1.2 (Rolle 定理)**
 > 
 > 设函数 $y=f\left(x\right)$ 在闭区间 $\left[a,b\right]$ 上连续, 在 $\left(a,b\right)$ 中处处可导, 且 $f\left(a\right)=f\left(b\right)$. 则在 $\left(a,b\right)$ 中至少存在一点 $c$, 使得 $f'\left(c\right)=0$.
 
-> **定理 1.3 (拉格朗日中值定理)**
+> **定理 1.3 (Lagrange 中值定理)**
 > 
 > 设 $y=f\left(x\right)$ 在 $\left[a,b\right]$ 上连续, 在 $\left(a,b\right)$ 内可导. 则存在 $c\in\left(a,b\right)$, 使得 $f'\left(c\right)=\frac{f\left(b\right)-f\left(a\right)}{b-a}$.
 
@@ -40,7 +40,7 @@ $$
 f\left(x\right)<{}l+\varepsilon=\frac{f\left(x_0\right)+l}{2}<{}f\left(x_0\right).
 $$
 
-考虑闭区间 $\left[-A,A\right]$ 上的连续函数 $f$. 由于 $f\left(-A\right)<{}f\left(x_0\right)$ 且 $f\left(A\right)<{}f\left(x_0\right)$, 而 $x_0\in\left(-A,A\right)$, 故 $f$ 在 $\left[-A,A\right]$ 上的最大值不在端点处达到, 而在某点 $c\in\left(-A,A\right)$ 处达到. 于是 $c$ 为极大值点. 又 $f$ 在 $\left(-A,A\right)$ 内可导, 由**定理 1.1 (费马定理)**, $f'\left(c\right)=0$.
+考虑闭区间 $\left[-A,A\right]$ 上的连续函数 $f$. 由于 $f\left(-A\right)<{}f\left(x_0\right)$ 且 $f\left(A\right)<{}f\left(x_0\right)$, 而 $x_0\in\left(-A,A\right)$, 故 $f$ 在 $\left[-A,A\right]$ 上的最大值不在端点处达到, 而在某点 $c\in\left(-A,A\right)$ 处达到. 于是 $c$ 为极大值点. 又 $f$ 在 $\left(-A,A\right)$ 内可导, 由**定理 1.1 (Fermat 定理)**, $f'\left(c\right)=0$.
 
 $\blacksquare$
 
@@ -50,7 +50,7 @@ $\blacksquare$
 
 ### 解答 3.1-2
 
-反证法. 设 $n$ 为偶数, 假定 $p\left(x\right)$ 至少有三个不同的实根 $x_1<{}x_2<{}x_3$. 由**定理 1.2 (罗尔定理)**, 在 $\left(x_1,x_2\right)$ 与 $\left(x_2,x_3\right)$ 内分别存在点 $\xi_1,\xi_2$, 使得
+反证法. 设 $n$ 为偶数, 假定 $p\left(x\right)$ 至少有三个不同的实根 $x_1<{}x_2<{}x_3$. 由**定理 1.2 (Rolle 定理)**, 在 $\left(x_1,x_2\right)$ 与 $\left(x_2,x_3\right)$ 内分别存在点 $\xi_1,\xi_2$, 使得
 
 $$
 p'\left(\xi_1\right)=0,\quad{}p'\left(\xi_2\right)=0.
@@ -58,13 +58,13 @@ $$
 
 而 $p'\left(x\right)=nx^{n-1}+q$. 因 $n$ 为偶数, $n-1$ 为奇数, 方程 $nx^{n-1}+q=0$ 至多有一个实根. 这与 $p'\left(\xi_1\right)=p'\left(\xi_2\right)=0$ 且 $\xi_1\ne\xi_2$ 矛盾. 故 $n$ 为偶数时 $p\left(x\right)$ 至多有两个实根.
 
-设 $n$ 为奇数, 假定 $p\left(x\right)$ 至少有四个不同的实根 $x_1<{}x_2<{}x_3<{}x_4$. 由**定理 1.2 (罗尔定理)**, 在 $\left(x_1,x_2\right)$, $\left(x_2,x_3\right)$, $\left(x_3,x_4\right)$ 内分别存在 $\xi_1,\xi_2,\xi_3$, 使得
+设 $n$ 为奇数, 假定 $p\left(x\right)$ 至少有四个不同的实根 $x_1<{}x_2<{}x_3<{}x_4$. 由**定理 1.2 (Rolle 定理)**, 在 $\left(x_1,x_2\right)$, $\left(x_2,x_3\right)$, $\left(x_3,x_4\right)$ 内分别存在 $\xi_1,\xi_2,\xi_3$, 使得
 
 $$
 p'\left(\xi_1\right)=p'\left(\xi_2\right)=p'\left(\xi_3\right)=0.
 $$
 
-再对 $p'\left(x\right)$ 使用**定理 1.2 (罗尔定理)**, 在 $\left(\xi_1,\xi_2\right)$ 与 $\left(\xi_2,\xi_3\right)$ 内分别存在 $\eta_1,\eta_2$, 使得
+再对 $p'\left(x\right)$ 使用**定理 1.2 (Rolle 定理)**, 在 $\left(\xi_1,\xi_2\right)$ 与 $\left(\xi_2,\xi_3\right)$ 内分别存在 $\eta_1,\eta_2$, 使得
 
 $$
 p''\left(\eta_1\right)=0,\quad{}p''\left(\eta_2\right)=0.
@@ -162,7 +162,7 @@ $\blacksquare$
 
 ### 解答 3.1-8
 
-设 $\lim_{x\to{}x_0}f'\left(x\right)=A$. 对任意 $x\in{}U\setminus\left\{x_0\right\}$, 在以 $x_0$ 与 $x$ 为端点的闭区间上应用**定理 1.3 (拉格朗日中值定理)**, 存在介于 $x_0$ 与 $x$ 之间的点 $\xi$, 使得
+设 $\lim_{x\to{}x_0}f'\left(x\right)=A$. 对任意 $x\in{}U\setminus\left\{x_0\right\}$, 在以 $x_0$ 与 $x$ 为端点的闭区间上应用**定理 1.3 (Lagrange 中值定理)**, 存在介于 $x_0$ 与 $x$ 之间的点 $\xi$, 使得
 
 $$
 f\left(x\right)-f\left(x_0\right)=f'\left(\xi\right)\left(x-x_0\right).
@@ -186,7 +186,7 @@ $\blacksquare$
 
 ## 3.1-10
 
-证明达布定理: 设 $y=f\left(x\right)$ 在 $\left(a,b\right)$ 中可导. 若存在 $x_1,x_2\in\left(a,b\right)$, 使得 $f'\left(x_1\right)>0$, $f'\left(x_2\right)<0$, 则 $x_1$ 与 $x_2$ 之间有一点 $c$, 使得 $f'\left(c\right)=0$.
+证明 Darboux 定理: 设 $y=f\left(x\right)$ 在 $\left(a,b\right)$ 中可导. 若存在 $x_1,x_2\in\left(a,b\right)$, 使得 $f'\left(x_1\right)>0$, $f'\left(x_2\right)<0$, 则 $x_1$ 与 $x_2$ 之间有一点 $c$, 使得 $f'\left(c\right)=0$.
 
 ### 解答 3.1-10
 
@@ -204,7 +204,7 @@ $$
 
 因 $x-x_2<0$, 故 $f\left(x\right)-f\left(x_2\right)>0$, 即 $f\left(x\right)>f\left(x_2\right)$.
 
-考虑 $f$ 在闭区间 $\left[x_1,x_2\right]$ 上的最大值. 由上述讨论, $f$ 在 $x_1$ 右侧附近的点处函数值大于 $f\left(x_1\right)$, 故最大值不在 $x_1$ 处达到; 同理, 最大值不在 $x_2$ 处达到. 因此最大值在某点 $c\in\left(x_1,x_2\right)$ 处达到, 即 $c$ 为极大值点. 又 $f$ 在 $\left(a,b\right)$ 内可导, 由**定理 1.1 (费马定理)**, $f'\left(c\right)=0$.
+考虑 $f$ 在闭区间 $\left[x_1,x_2\right]$ 上的最大值. 由上述讨论, $f$ 在 $x_1$ 右侧附近的点处函数值大于 $f\left(x_1\right)$, 故最大值不在 $x_1$ 处达到; 同理, 最大值不在 $x_2$ 处达到. 因此最大值在某点 $c\in\left(x_1,x_2\right)$ 处达到, 即 $c$ 为极大值点. 又 $f$ 在 $\left(a,b\right)$ 内可导, 由**定理 1.1 (Fermat 定理)**, $f'\left(c\right)=0$.
 
 $\blacksquare$
 
@@ -214,7 +214,7 @@ $\blacksquare$
 
 ### 解答 3.1-11
 
-用反证法. 假定 $f$ 在 $\left(a,b\right)$ 中既不严格递增也不严格递减. 则由**定理 1.3 (拉格朗日中值定理)**, 存在两点使得 $f$ 的增量为正, 又存在两点使得 $f$ 的增量为负, 故 $f'$ 在某处取正值, 在某处取负值. 由 3.1-10 的达布定理, $f'$ 必取零值, 与 $f'\left(x\right)\ne0$ 矛盾. 故 $f$ 只能严格递增或严格递减.
+用反证法. 假定 $f$ 在 $\left(a,b\right)$ 中既不严格递增也不严格递减. 则由**定理 1.3 (Lagrange 中值定理)**, 存在两点使得 $f$ 的增量为正, 又存在两点使得 $f$ 的增量为负, 故 $f'$ 在某处取正值, 在某处取负值. 由 3.1-10 的 Darboux 定理, $f'$ 必取零值, 与 $f'\left(x\right)\ne0$ 矛盾. 故 $f$ 只能严格递增或严格递减.
 
 $\blacksquare$
 
@@ -294,19 +294,19 @@ $\blacksquare$
 
 ### 解答 3.2-1
 
-(1) 这是 $\frac00$ 型. 由**定理 2.2 (洛必达法则, $\frac00$ 型)**,
+(1) 这是 $\frac00$ 型. 由**定理 2.2 (l'Hôpital 法则, $\frac00$ 型)**,
 
 $$
 \lim_{x\to0}\frac{\ln\left(\cos{}ax\right)}{\ln\left(\cos{}bx\right)}=\lim_{x\to0}\frac{\frac{-a\sin{}ax}{\cos{}ax}}{\frac{-b\sin{}bx}{\cos{}bx}}=\lim_{x\to0}\frac{a\tan{}ax}{b\tan{}bx}=\frac{a^2}{b^2}.
 $$
 
-(2) 这是 $\frac00$ 型. 由**定理 2.2 (洛必达法则, $\frac00$ 型)**,
+(2) 这是 $\frac00$ 型. 由**定理 2.2 (l'Hôpital 法则, $\frac00$ 型)**,
 
 $$
 \lim_{x\to0}\frac{a^x-1}{x}=\lim_{x\to0}\frac{a^x\ln{}a}{1}=\ln{}a.
 $$
 
-(3) 这是 $\frac00$ 型. 由**定理 2.2 (洛必达法则, $\frac00$ 型)**,
+(3) 这是 $\frac00$ 型. 由**定理 2.2 (l'Hôpital 法则, $\frac00$ 型)**,
 
 $$
 \lim_{x\to0}\frac{\tan{}x-x}{x-\arcsin{}x}=\lim_{x\to0}\frac{\sec^2x-1}{1-\frac1{\sqrt{1-x^2}}}.
@@ -316,13 +316,13 @@ $$
 
 (4) 这是 $0^0$ 型. 令 $y=x^x$, 则 $\ln{}y=x\ln{}x$. 由 (5) 知 $\lim_{x\to0+}x\ln{}x=0$, 故 $\lim_{x\to0+}x^x=e^0=1$.
 
-(5) 这是 $0\cdot\infty$ 型. 改写为 $\frac{\infty}{\infty}$ 后应用**定理 2.3 (洛必达法则, $\frac{\infty}{\infty}$ 型)**:
+(5) 这是 $0\cdot\infty$ 型. 改写为 $\frac{\infty}{\infty}$ 后应用**定理 2.3 (l'Hôpital 法则, $\frac{\infty}{\infty}$ 型)**:
 
 $$
 \lim_{x\to0+}x\ln{}x=\lim_{x\to0+}\frac{\ln{}x}{1/x}=\lim_{x\to0+}\frac{1/x}{-1/x^2}=\lim_{x\to0+}\left(-x\right)=0.
 $$
 
-(6) 这是 $\frac{\infty}{\infty}$ 型. 由**定理 2.3 (洛必达法则, $\frac{\infty}{\infty}$ 型)**,
+(6) 这是 $\frac{\infty}{\infty}$ 型. 由**定理 2.3 (l'Hôpital 法则, $\frac{\infty}{\infty}$ 型)**,
 
 $$
 \lim_{x\to0+}\frac{\ln\left(\sin{}x\right)}{x^2}=\lim_{x\to0+}\frac{\cot{}x}{2x}=\lim_{x\to0+}\frac{\cos{}x}{2x\sin{}x}=+\infty.
@@ -354,7 +354,7 @@ $$
 
 于是 $\frac{f'\left(x\right)}{g'\left(x\right)}=2x\sin\frac1x-\cos\frac1x$. 当 $x\to0$ 时, $2x\sin\frac1x\to0$, 但 $\cos\frac1x$ 振荡无极限. 故 $\lim_{x\to0}\frac{f'\left(x\right)}{g'\left(x\right)}$ 不存在.
 
-这说明: $\lim\frac{f'}{g'}$ 不存在时, $\lim\frac{f}{g}$ 仍可能存在, 即洛必达法则的逆命题不成立.
+这说明: $\lim\frac{f'}{g'}$ 不存在时, $\lim\frac{f}{g}$ 仍可能存在, 即 l'Hôpital 法则的逆命题不成立.
 
 $\blacksquare$
 
@@ -386,13 +386,13 @@ $$
 g''\left(a\right)=f''\left(a\right)-T''\left(a\right)=0.
 $$
 
-下面证明 $g\left(x\right)=o\left(\left(\Delta{}x\right)^2\right)$. 这是 $\frac00$ 型. 由**定理 2.2 (洛必达法则, $\frac00$ 型)**,
+下面证明 $g\left(x\right)=o\left(\left(\Delta{}x\right)^2\right)$. 这是 $\frac00$ 型. 由**定理 2.2 (l'Hôpital 法则, $\frac00$ 型)**,
 
 $$
 \lim_{\Delta{}x\to0}\frac{g\left(x\right)}{\left(\Delta{}x\right)^2}=\lim_{\Delta{}x\to0}\frac{g'\left(x\right)}{2\Delta{}x}.
 $$
 
-右端仍是 $\frac00$ 型. 再用一次**定理 2.2 (洛必达法则, $\frac00$ 型)**,
+右端仍是 $\frac00$ 型. 再用一次**定理 2.2 (l'Hôpital 法则, $\frac00$ 型)**,
 
 $$
 \lim_{\Delta{}x\to0}\frac{g'\left(x\right)}{2\Delta{}x}=\lim_{\Delta{}x\to0}\frac{g''\left(x\right)}2=\frac{g''\left(a\right)}2=0.

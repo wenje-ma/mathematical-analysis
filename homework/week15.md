@@ -8,7 +8,7 @@
 > 
 > $\int_Lf\left(x,y,z\right)\,\mathrm{d}s=\int_\alpha^\beta{}f\left(x\left(t\right),y\left(t\right),z\left(t\right)\right)\sqrt{\left[x'\right]^2+\left[y'\right]^2+\left[z'\right]^2}\,\mathrm{d}t$.
 
-> **定理 2.2 (格林公式)**
+> **定理 2.2 (Green 公式)**
 > 
 > 设 $L$ 为逐段光滑的简单闭曲线, 所围区域为 $D$, $P,Q$ 在 $D$ 上有一阶连续偏导数. 则 $\oint_{L^+}P\,\mathrm{d}x+Q\,\mathrm{d}y=\iint_D\left(\frac{\partial{}Q}{\partial{}x}-\frac{\partial{}P}{\partial{}y}\right)\mathrm{d}x\mathrm{d}y$.
 
@@ -136,7 +136,7 @@ $\blacksquare$
 
 ## 9.1-3
 
-求阿基米德螺线 $x=at\cos{}t$, $y=at\sin{}t$ ($0\le{}t\le2\pi$) 的弧长.
+求 Archimedes 螺线 $x=at\cos{}t$, $y=at\sin{}t$ ($0\le{}t\le2\pi$) 的弧长.
 
 ### 解答 9.1-3
 
@@ -196,7 +196,7 @@ $\blacksquare$
 
 ### 解答 9.2-1
 
-由**定理 2.2 (格林公式)**, 原式 $=\iint_D\left(2x+2y\right)\,\mathrm{d}x\mathrm{d}y$. 由对称性, 积分为 $0$.
+由**定理 2.2 (Green 公式)**, 原式 $=\iint_D\left(2x+2y\right)\,\mathrm{d}x\mathrm{d}y$. 由对称性, 积分为 $0$.
 
 $\blacksquare$
 
@@ -212,7 +212,7 @@ $\blacksquare$
 
 ## 9.2-3
 
-应用格林公式计算:
+应用 Green 公式计算:
 
 (1) $\oint_{L^+}\left(xy^2+y^3\right)\,\mathrm{d}y-\left(x^3+x^2y\right)\,\mathrm{d}x$, $L$ 为圆周;
 
@@ -222,7 +222,7 @@ $\blacksquare$
 
 ### 解答 9.2-3
 
-(1) 由**定理 2.2 (格林公式)**, $=\iint_D\left(x^2+y^2\right)=\frac{\pi{}R^4}{2}$.
+(1) 由**定理 2.2 (Green 公式)**, $=\iint_D\left(x^2+y^2\right)=\frac{\pi{}R^4}{2}$.
 
 (2) $\frac{\partial{}Q}{\partial{}x}-\frac{\partial{}P}{\partial{}y}=y^2$. $=\frac{25}{6}$.
 
@@ -236,6 +236,6 @@ $\blacksquare$
 
 ### 解答 9.2-4
 
-$P=yf\left(xy\right)$, $Q=xf\left(xy\right)$. 计算得 $\frac{\partial{}P}{\partial{}y}=\frac{\partial{}Q}{\partial{}x}=f\left(xy\right)+xyf'\left(xy\right)$. 由**定理 2.2 (格林公式)**, 原式 $=0$.
+$P=yf\left(xy\right)$, $Q=xf\left(xy\right)$. 计算得 $\frac{\partial{}P}{\partial{}y}=\frac{\partial{}Q}{\partial{}x}=f\left(xy\right)+xyf'\left(xy\right)$. 由**定理 2.2 (Green 公式)**, 原式 $=0$.
 
 $\blacksquare$

@@ -12,7 +12,7 @@
 > 
 > 设 $\sum{}a_n$ 与 $\sum{}b_n$ 为正项级数, 且 $\lim_{n\to\infty}\frac{a_n}{b_n}=l$. 当 $0<{}l<+\infty$ 时两级数同敛散.
 
-> **定理 2.6 (达朗贝尔判别法)**
+> **定理 2.6 (d'Alembert 判别法)**
 > 
 > 设 $\sum{}a_n$ 为正项级数. 若 $\lim_{n\to\infty}\frac{a_{n+1}}{a_n}=r$, 则当 $r<1$ 时收敛, 当 $r>1$ 时发散.
 
@@ -26,7 +26,7 @@
 
 ### 解答 9.4-8
 
-旋度 $\nabla\times\boldsymbol{F}=2\left(y-z,z-x,x-y\right)$. 取曲面 $S$ 为上半球面. 由**定理 4.2 (斯托克斯公式)**, 化简后被积函数为 $2\left(R-\frac{Ry}{z}\right)$. 由对称性, $y/z$ 项积分为 $0$. 故 $\oint_{L^+}=2\pi{}Rr^2$.
+旋度 $\nabla\times\boldsymbol{F}=2\left(y-z,z-x,x-y\right)$. 取曲面 $S$ 为上半球面. 由**定理 4.2 (Stokes 公式)**, 化简后被积函数为 $2\left(R-\frac{Ry}{z}\right)$. 由对称性, $y/z$ 项积分为 $0$. 故 $\oint_{L^+}=2\pi{}Rr^2$.
 
 $\blacksquare$
 
@@ -158,7 +158,7 @@ $\blacksquare$
 
 ### 解答 10.2-1-15
 
-$\frac{a_{n+1}}{a_n}=\frac{n+1}{2\left(2n+1\right)}\to\frac14<1$. 由**定理 2.6 (达朗贝尔判别法)**, 级数收敛.
+$\frac{a_{n+1}}{a_n}=\frac{n+1}{2\left(2n+1\right)}\to\frac14<1$. 由**定理 2.6 (d'Alembert 判别法)**, 级数收敛.
 
 $\blacksquare$
 

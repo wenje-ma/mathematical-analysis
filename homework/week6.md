@@ -124,7 +124,7 @@ $\blacksquare$
 
 由高阶导数的定义, $n$ 阶导数由 $n-1$ 阶导数再求导得到.
 
-(1) 由莱布尼茨公式, 其中 $u=x^2$, $v=e^x$.
+(1) 由 Leibniz 公式, 其中 $u=x^2$, $v=e^x$.
 
 $$
 u'=2x,\quad{}u''=2,\quad{}u^{\left(k\right)}=0\quad\left(k\ge3\right).
@@ -232,7 +232,7 @@ $$
 W'=f'_{11}f_{22}+f_{11}f'_{22}-f'_{12}f_{21}-f_{12}f'_{21}=\begin{vmatrix}f'_{11}&f'_{12}\\f_{21}&f_{22}\end{vmatrix}+\begin{vmatrix}f_{11}&f_{12}\\f'_{21}&f'_{22}\end{vmatrix}.
 $$
 
-一般地, 由莱布尼茨公式,
+一般地, 由 Leibniz 公式,
 
 $$
 W^{\left(n\right)}\left(x\right)=\sum_{k=0}^n\binom{n}k\begin{vmatrix}f_{11}^{\left(k\right)}&f_{12}^{\left(n-k\right)}\\f_{21}&f_{22}\end{vmatrix}+\sum_{k=0}^n\binom{n}k\begin{vmatrix}f_{11}&f_{12}\\f_{21}^{\left(k\right)}&f_{22}^{\left(n-k\right)}\end{vmatrix}.

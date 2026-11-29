@@ -12,11 +12,11 @@
 > 
 > 设 $y=f\left(x\right)$ 在 $\left(a,b\right)$ 中可导, $x_0\in\left(a,b\right)$ 是其稳定点, 并假定 $f$ 在 $x_0$ 有二阶导数. 若 $f''\left(x_0\right)>0$, 则 $x_0$ 为极小值点; 若 $f''\left(x_0\right)<0$, 则 $x_0$ 为极大值点.
 
-> **定理 4.1 (局部泰勒展开式)**
+> **定理 4.1 (局部 Taylor 展开式)**
 > 
 > 设 $y=f\left(x\right)$ 在 $x_0$ 点附近有定义, 且有 $n$ 阶导数 $f^{\left(n\right)}\left(x_0\right)$. 则 $f\left(x\right)=f\left(x_0\right)+f'\left(x_0\right)\left(x-x_0\right)+\cdots+\frac{f^{\left(n\right)}\left(x_0\right)}{n!}\left(x-x_0\right)^n+o\left(\left(x-x_0\right)^n\right)$ ($x\to{}x_0$).
 
-> **定理 4.2 (带拉格朗日余项的泰勒公式)**
+> **定理 4.2 (带 Lagrange 余项的 Taylor 公式)**
 > 
 > 设 $y=f\left(x\right)$ 在 $\left[a,b\right]$ 上有 $n$ 阶连续导数, 在 $\left(a,b\right)$ 中有 $n+1$ 阶导数. 则对任意 $x,x_0\in\left[a,b\right]$, 存在介于 $x_0$ 与 $x$ 之间的点 $\xi$, 使得 $f\left(x\right)=f\left(x_0\right)+f'\left(x_0\right)\left(x-x_0\right)+\cdots+\frac{f^{\left(n+1\right)}\left(\xi\right)}{\left(n+1\right)!}\left(x-x_0\right)^{n+1}$.
 
@@ -172,11 +172,11 @@ $\blacksquare$
 
 ## 3.4-1-2
 
-写出函数 $y=\frac1{1-x}$ 在 $x=0$ 点的局部泰勒公式.
+写出函数 $y=\frac1{1-x}$ 在 $x=0$ 点的局部 Taylor 公式.
 
 ### 解答 3.4-1-2
 
-对 $f\left(x\right)=\frac1{1-x}$ 求各阶导数: $f^{\left(n\right)}\left(x\right)=\frac{n!}{\left(1-x\right)^{n+1}}$. 故 $f^{\left(n\right)}\left(0\right)=n!$. 由**定理 4.1 (局部泰勒展开式)**,
+对 $f\left(x\right)=\frac1{1-x}$ 求各阶导数: $f^{\left(n\right)}\left(x\right)=\frac{n!}{\left(1-x\right)^{n+1}}$. 故 $f^{\left(n\right)}\left(0\right)=n!$. 由**定理 4.1 (局部 Taylor 展开式)**,
 
 $$
 \frac1{1-x}=1+x+x^2+\cdots+x^n+o\left(x^n\right)\quad\left(x\to0\right).
@@ -186,11 +186,11 @@ $\blacksquare$
 
 ## 3.4-1-4
 
-写出函数 $y=\arctan{}x$ 在 $x=0$ 点的局部泰勒公式 (展开至 $x^5$ 为止).
+写出函数 $y=\arctan{}x$ 在 $x=0$ 点的局部 Taylor 公式 (展开至 $x^5$ 为止).
 
 ### 解答 3.4-1-4
 
-计算得 $f\left(0\right)=0$, $f'\left(0\right)=1$, $f''\left(0\right)=0$, $f'''\left(0\right)=-2$, $f^{\left(4\right)}\left(0\right)=0$, $f^{\left(5\right)}\left(0\right)=24$. 由**定理 4.1 (局部泰勒展开式)**,
+计算得 $f\left(0\right)=0$, $f'\left(0\right)=1$, $f''\left(0\right)=0$, $f'''\left(0\right)=-2$, $f^{\left(4\right)}\left(0\right)=0$, $f^{\left(5\right)}\left(0\right)=24$. 由**定理 4.1 (局部 Taylor 展开式)**,
 
 $$
 \arctan{}x=x-\frac{x^3}{3}+\frac{x^5}{5}+o\left(x^5\right)\quad\left(x\to0\right).
@@ -200,11 +200,11 @@ $\blacksquare$
 
 ## 3.4-1-5
 
-写出函数 $y=\tan{}x$ 在 $x=0$ 点的局部泰勒公式 (展开至 $x^3$ 为止).
+写出函数 $y=\tan{}x$ 在 $x=0$ 点的局部 Taylor 公式 (展开至 $x^3$ 为止).
 
 ### 解答 3.4-1-5
 
-计算得 $f\left(0\right)=0$, $f'\left(0\right)=1$, $f''\left(0\right)=0$, $f'''\left(0\right)=2$. 由**定理 4.1 (局部泰勒展开式)**,
+计算得 $f\left(0\right)=0$, $f'\left(0\right)=1$, $f''\left(0\right)=0$, $f'''\left(0\right)=2$. 由**定理 4.1 (局部 Taylor 展开式)**,
 
 $$
 \tan{}x=x+\frac{x^3}{3}+o\left(x^3\right)\quad\left(x\to0\right).
@@ -214,11 +214,11 @@ $\blacksquare$
 
 ## 3.4-4
 
-将 $y=\sin\left(x+\alpha\right)$ 在 $\alpha=0$ 点展开成带拉格朗日余项的泰勒公式, 并估计余项大小.
+将 $y=\sin\left(x+\alpha\right)$ 在 $\alpha=0$ 点展开成带 Lagrange 余项的 Taylor 公式, 并估计余项大小.
 
 ### 解答 3.4-4
 
-将 $x$ 视作常数, 对 $\alpha$ 求导: $\frac{\mathrm{d}}{\mathrm{d}\alpha}\sin\left(x+\alpha\right)=\cos\left(x+\alpha\right)$, $\frac{\mathrm{d}^2}{\mathrm{d}\alpha^2}\sin\left(x+\alpha\right)=-\sin\left(x+\alpha\right)$. 在 $\alpha=0$ 处, $\sin{}x$ 与 $\cos{}x$. 由**定理 4.2 (带拉格朗日余项的泰勒公式)**,
+将 $x$ 视作常数, 对 $\alpha$ 求导: $\frac{\mathrm{d}}{\mathrm{d}\alpha}\sin\left(x+\alpha\right)=\cos\left(x+\alpha\right)$, $\frac{\mathrm{d}^2}{\mathrm{d}\alpha^2}\sin\left(x+\alpha\right)=-\sin\left(x+\alpha\right)$. 在 $\alpha=0$ 处, $\sin{}x$ 与 $\cos{}x$. 由**定理 4.2 (带 Lagrange 余项的 Taylor 公式)**,
 
 $$
 \sin\left(x+\alpha\right)=\sin{}x+\left(\cos{}x\right)\alpha-\frac{\sin\left(x+\xi\right)}2\alpha^2,
@@ -230,13 +230,13 @@ $\blacksquare$
 
 ## 3.4-5
 
-将 $y=x+\frac{x^3}3$ 在 $x=\pm1$ 点展成泰勒公式. 说明: 任何多项式 $P_n\left(x\right)$ 在任何一点 $a$ 的 $n$ 次泰勒展开式之余项为 $0$.
+将 $y=x+\frac{x^3}3$ 在 $x=\pm1$ 点展成 Taylor 公式. 说明: 任何多项式 $P_n\left(x\right)$ 在任何一点 $a$ 的 $n$ 次 Taylor 展开式之余项为 $0$.
 
 ### 解答 3.4-5
 
 $f'\left(x\right)=1+x^2$, $f''\left(x\right)=2x$, $f'''\left(x\right)=2$, $f^{\left(4\right)}\left(x\right)=0$.
 
-在 $x=1$ 处: $f\left(1\right)=\frac43$, $f'\left(1\right)=2$, $f''\left(1\right)=2$, $f'''\left(1\right)=2$. 由**定理 4.1 (局部泰勒展开式)**,
+在 $x=1$ 处: $f\left(1\right)=\frac43$, $f'\left(1\right)=2$, $f''\left(1\right)=2$, $f'''\left(1\right)=2$. 由**定理 4.1 (局部 Taylor 展开式)**,
 
 $$
 x+\frac{x^3}3=\frac43+2\left(x-1\right)+\left(x-1\right)^2+\frac13\left(x-1\right)^3.
@@ -248,17 +248,17 @@ $$
 x+\frac{x^3}3=-\frac43+2\left(x+1\right)-\left(x+1\right)^2+\frac13\left(x+1\right)^3.
 $$
 
-对于一般多项式 $P_n\left(x\right)$, $P_n^{\left(n+1\right)}\left(x\right)\equiv0$. 由**定理 4.2 (带拉格朗日余项的泰勒公式)**, 余项 $R_n\left(x\right)=0$. 即多项式的泰勒展开式是精确的.
+对于一般多项式 $P_n\left(x\right)$, $P_n^{\left(n+1\right)}\left(x\right)\equiv0$. 由**定理 4.2 (带 Lagrange 余项的 Taylor 公式)**, 余项 $R_n\left(x\right)=0$. 即多项式的 Taylor 展开式是精确的.
 
 $\blacksquare$
 
 ## 3.4-7
 
-设 $y=f\left(x\right)$ 在 $a$ 点有 $n+1$ 阶导数. 证明: $f$ 在 $a$ 的 $n+1$ 阶泰勒多项式的导数等于 $f'$ 在 $a$ 点的 $n$ 阶泰勒多项式.
+设 $y=f\left(x\right)$ 在 $a$ 点有 $n+1$ 阶导数. 证明: $f$ 在 $a$ 的 $n+1$ 阶 Taylor 多项式的导数等于 $f'$ 在 $a$ 点的 $n$ 阶 Taylor 多项式.
 
 ### 解答 3.4-7
 
-$f$ 在 $a$ 点的 $n+1$ 阶泰勒多项式为
+$f$ 在 $a$ 点的 $n+1$ 阶 Taylor 多项式为
 
 $$
 T_{n+1}\left(x\right)=f\left(a\right)+f'\left(a\right)\left(x-a\right)+\cdots+\frac{f^{\left(n+1\right)}\left(a\right)}{\left(n+1\right)!}\left(x-a\right)^{n+1}.
@@ -270,7 +270,7 @@ $$
 T_{n+1}'\left(x\right)=f'\left(a\right)+f''\left(a\right)\left(x-a\right)+\cdots+\frac{f^{\left(n+1\right)}\left(a\right)}{n!}\left(x-a\right)^n.
 $$
 
-而 $f'$ 在 $a$ 点的 $n$ 阶泰勒多项式为
+而 $f'$ 在 $a$ 点的 $n$ 阶 Taylor 多项式为
 
 $$
 U_n\left(x\right)=f'\left(a\right)+f''\left(a\right)\left(x-a\right)+\cdots+\frac{f^{\left(n+1\right)}\left(a\right)}{n!}\left(x-a\right)^n.
@@ -292,7 +292,7 @@ $$
 \frac1{1+x^2}=1-x^2+x^4-\cdots+\left(-1\right)^mx^{2m}+o\left(x^{2m}\right).
 $$
 
-由 3.4-7 的结果, $f\left(x\right)$ 的 $2m+1$ 阶泰勒多项式为上述多项式逐项积分:
+由 3.4-7 的结果, $f\left(x\right)$ 的 $2m+1$ 阶 Taylor 多项式为上述多项式逐项积分:
 
 $$
 \arctan{}x=x-\frac{x^3}3+\frac{x^5}5-\cdots+\left(-1\right)^m\frac{x^{2m+1}}{2m+1}+o\left(x^{2m+1}\right).
@@ -306,7 +306,7 @@ $\blacksquare$
 
 ### 解答 3.4-11
 
-误差为拉格朗日余项:
+误差为 Lagrange 余项:
 
 $$
 R_1=\frac{f''\left(\xi\right)}2\left(0.16\right)^2,\quad\xi\in\left(32,32.16\right).
@@ -332,7 +332,7 @@ $\blacksquare$
 
 ### 解答 3.4-12
 
-由**定理 4.1 (局部泰勒展开式)**, 在 $x_0$ 附近,
+由**定理 4.1 (局部 Taylor 展开式)**, 在 $x_0$ 附近,
 
 $$
 f\left(x\right)-f\left(x_0\right)=\frac{f^{\left(n\right)}\left(x_0\right)}{n!}\left(x-x_0\right)^n+o\left(\left(x-x_0\right)^n\right).

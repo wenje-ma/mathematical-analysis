@@ -1,10 +1,10 @@
 # week24
 
-> **定理 3.1 (狄利克雷收敛定理)**
+> **定理 3.1 (Dirichlet 收敛定理)**
 > 
-> 设 $f\left(x\right)$ 以 $2\pi$ 为周期且逐段单调有界, 则其傅里叶级数在每点 $x$ 收敛于 $\frac{f\left(x+0\right)+f\left(x-0\right)}2$.
+> 设 $f\left(x\right)$ 以 $2\pi$ 为周期且逐段单调有界, 则其 Fourier 级数在每点 $x$ 收敛于 $\frac{f\left(x+0\right)+f\left(x-0\right)}2$.
 
-> **定理 4.1 (贝塞尔不等式)**
+> **定理 4.1 (Bessel 不等式)**
 > 
 > $\frac{a_0^2}2+\sum_{n=1}^\infty\left(a_n^2+b_n^2\right)\le\frac1\pi\int_{-\pi}^\pi{}f^2\left(x\right)\mathrm{d}x$, 特别地 $\sum{}a_n^2$ 与 $\sum{}b_n^2$ 均收敛.
 
@@ -24,7 +24,7 @@ $\blacksquare$
 
 ## 13.1-2
 
-证明柯西-施瓦茨不等式: $\left|\left\langle{}f,g\right\rangle\right|\le\left|f\right|\cdot\left|g\right|$.
+证明 Cauchy-Schwarz 不等式: $\left|\left\langle{}f,g\right\rangle\right|\le\left|f\right|\cdot\left|g\right|$.
 
 ### 解答 13.1-2
 
@@ -54,31 +54,31 @@ $\blacksquare$
 
 ## 13.2-1-1
 
-求 $f\left(x\right)=x^2$ ($-\pi\le{}x\le\pi$) 的傅里叶级数.
+求 $f\left(x\right)=x^2$ ($-\pi\le{}x\le\pi$) 的 Fourier 级数.
 
 ### 解答 13.2-1-1
 
-由**命题 (傅里叶系数)**, $a_0=\frac{2\pi^2}3$, $a_n=\frac{4\left(-1\right)^n}{n^2}$, $b_n=0$. 故 $x^2\sim\frac{\pi^2}3+4\sum_{n=1}^\infty\frac{\left(-1\right)^n}{n^2}\cos{}nx$.
+由**命题 (Fourier 系数)**, $a_0=\frac{2\pi^2}3$, $a_n=\frac{4\left(-1\right)^n}{n^2}$, $b_n=0$. 故 $x^2\sim\frac{\pi^2}3+4\sum_{n=1}^\infty\frac{\left(-1\right)^n}{n^2}\cos{}nx$.
 
 $\blacksquare$
 
 ## 13.2-1-3
 
-求 $f\left(x\right)=\sin^4x$ 的傅里叶级数.
+求 $f\left(x\right)=\sin^4x$ 的 Fourier 级数.
 
 ### 解答 13.2-1-3
 
-三角恒等变换得 $\sin^4x=\frac38-\frac12\cos2x+\frac18\cos4x$. 由**命题 (傅里叶系数)** 直接读出系数.
+三角恒等变换得 $\sin^4x=\frac38-\frac12\cos2x+\frac18\cos4x$. 由**命题 (Fourier 系数)** 直接读出系数.
 
 $\blacksquare$
 
 ## 13.2-1-5
 
-求 $f\left(x\right)=\begin{cases}0,&-\pi\le{}x<0\\x,&0\le{}x\le\pi\end{cases}$ 的傅里叶级数.
+求 $f\left(x\right)=\begin{cases}0,&-\pi\le{}x<0\\x,&0\le{}x\le\pi\end{cases}$ 的 Fourier 级数.
 
 ### 解答 13.2-1-5
 
-由**命题 (傅里叶系数)**, $a_0=\frac\pi2$, $a_n=\frac{\left(-1\right)^n-1}{n^2\pi}$, $b_n=\frac{\left(-1\right)^{n+1}}n$. 故 $f\left(x\right)\sim\frac\pi4-\frac2\pi\sum_{k=0}^\infty\frac{\cos\left(2k+1\right)x}{\left(2k+1\right)^2}+\sum_{n=1}^\infty\frac{\left(-1\right)^{n+1}}n\sin{}nx$.
+由**命题 (Fourier 系数)**, $a_0=\frac\pi2$, $a_n=\frac{\left(-1\right)^n-1}{n^2\pi}$, $b_n=\frac{\left(-1\right)^{n+1}}n$. 故 $f\left(x\right)\sim\frac\pi4-\frac2\pi\sum_{k=0}^\infty\frac{\cos\left(2k+1\right)x}{\left(2k+1\right)^2}+\sum_{n=1}^\infty\frac{\left(-1\right)^{n+1}}n\sin{}nx$.
 
 $\blacksquare$
 
@@ -98,23 +98,23 @@ $\blacksquare$
 
 ### 解答 13.3-1
 
-由**命题 (傅里叶系数)**, $a_0=1$, $a_n=0$, $b_n=\frac{1-\left(-1\right)^n}{n\pi}$. 由**定理 3.1 (狄利克雷收敛定理)**, 连续点处等式成立. 取 $x=\frac\pi2$ 得 $\frac\pi4=\sum\frac{\left(-1\right)^n}{2n+1}$.
+由**命题 (Fourier 系数)**, $a_0=1$, $a_n=0$, $b_n=\frac{1-\left(-1\right)^n}{n\pi}$. 由**定理 3.1 (Dirichlet 收敛定理)**, 连续点处等式成立. 取 $x=\frac\pi2$ 得 $\frac\pi4=\sum\frac{\left(-1\right)^n}{2n+1}$.
 
 $\blacksquare$
 
 ## 13.3-3
 
-求 $f\left(x\right)=\left(\pi-\left|x\right|\right)^2$ 的傅里叶级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
+求 $f\left(x\right)=\left(\pi-\left|x\right|\right)^2$ 的 Fourier 级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
 
 ### 解答 13.3-3
 
-由**命题 (傅里叶系数)**, $a_0=\frac{2\pi^2}3$, $a_n=\frac4{n^2}$. 在 $x=0$ 处由**定理 3.1 (狄利克雷收敛定理)**, $\pi^2=\frac{\pi^2}3+4\sum\frac1{n^2}$, 得 $\sum\frac1{n^2}=\frac{\pi^2}6$. 由**定理 (封闭性方程)**, 得 $\sum\frac1{n^4}=\frac{\pi^4}{90}$.
+由**命题 (Fourier 系数)**, $a_0=\frac{2\pi^2}3$, $a_n=\frac4{n^2}$. 在 $x=0$ 处由**定理 3.1 (Dirichlet 收敛定理)**, $\pi^2=\frac{\pi^2}3+4\sum\frac1{n^2}$, 得 $\sum\frac1{n^2}=\frac{\pi^2}6$. 由**定理 (封闭性方程)**, 得 $\sum\frac1{n^4}=\frac{\pi^4}{90}$.
 
 $\blacksquare$
 
 ## 13.3-4
 
-利用 $f\left(x\right)=x^2$ ($\left|x\right|\le\pi$) 的傅里叶级数求 $\sum\frac{\left(-1\right)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
+利用 $f\left(x\right)=x^2$ ($\left|x\right|\le\pi$) 的 Fourier 级数求 $\sum\frac{\left(-1\right)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
 
 ### 解答 13.3-4
 
@@ -128,17 +128,17 @@ $\blacksquare$
 
 ### 解答 13.4-1
 
-由**定理 4.1 (贝塞尔不等式)**, $\sum\left(a_n^2+b_n^2\right)<\infty$. 由柯西-施瓦茨不等式, $\sum\left|\frac{a_n}n\right|\le\left(\sum{}a_n^2\right)^{1/2}\left(\sum\frac1{n^2}\right)^{1/2}<\infty$. 故绝对收敛.
+由**定理 4.1 (Bessel 不等式)**, $\sum\left(a_n^2+b_n^2\right)<\infty$. 由 Cauchy-Schwarz 不等式, $\sum\left|\frac{a_n}n\right|\le\left(\sum{}a_n^2\right)^{1/2}\left(\sum\frac1{n^2}\right)^{1/2}<\infty$. 故绝对收敛.
 
 $\blacksquare$
 
 ## 13.4-2
 
-说明 $\frac{a_0}2+\sum\frac1{\ln{}n\cdot\ln\ln{}n}\cos{}nx$ 处处收敛但不是任何可积函数的傅里叶级数.
+说明 $\frac{a_0}2+\sum\frac1{\ln{}n\cdot\ln\ln{}n}\cos{}nx$ 处处收敛但不是任何可积函数的 Fourier 级数.
 
 ### 解答 13.4-2
 
-收敛性: 由狄利克雷判别法. 不是傅里叶级数: 由**定理 4.1 (贝塞尔不等式)** 与 13.4-1, 必须 $\sum\frac{a_n}n$ 收敛, 但 $\sum\frac1{n\ln{}n\cdot\ln\ln{}n}$ 由积分判别法发散.
+收敛性: 由 Dirichlet 判别法. 不是 Fourier 级数: 由**定理 4.1 (Bessel 不等式)** 与 13.4-1, 必须 $\sum\frac{a_n}n$ 收敛, 但 $\sum\frac1{n\ln{}n\cdot\ln\ln{}n}$ 由积分判别法发散.
 
 $\blacksquare$
 

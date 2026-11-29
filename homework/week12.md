@@ -1,6 +1,6 @@
 # week12
 
-> **定理 1.3 (拉格朗日中值定理)**
+> **定理 1.3 (Lagrange 中值定理)**
 > 
 > 设 $y=f\left(x\right)$ 在 $\left[a,b\right]$ 上连续, 在 $\left(a,b\right)$ 内可导. 则存在 $c\in\left(a,b\right)$, 使得 $f'\left(c\right)=\frac{f\left(b\right)-f\left(a\right)}{b-a}$.
 
@@ -8,7 +8,7 @@
 > 
 > 设 $\left\{a_n\right\}$ 为一个有界序列. 则 $\left\{a_n\right\}$ 有极限之充要条件为其上极限与下极限相等.
 
-> **定理 2.2 (柯西收敛原理)**
+> **定理 2.2 (Cauchy 收敛原理)**
 > 
 > 序列 $\left\{a_n\right\}$ 有极限之充要条件是: 对任意给定的 $\varepsilon>0$, 存在自然数 $N$, 使得 $\left|a_n-a_m\right|<\varepsilon$ (只要 $m,n\ge{}N$).
 
@@ -30,7 +30,7 @@ $\blacksquare$
 
 ## 5.1-9
 
-设 $y=R\left(x\right)$ 为黎曼函数, 即 $R\left(x\right)=0$ ($x$ 为无理数), $R\left(x\right)=1/q$ ($x=p/q$ 为既约有理数). 证明:
+设 $y=R\left(x\right)$ 为 Riemann 函数, 即 $R\left(x\right)=0$ ($x$ 为无理数), $R\left(x\right)=1/q$ ($x=p/q$ 为既约有理数). 证明:
 
 (1) 对任意有理数 $x=p/q$, $\omega_R\left(x\right)=1/q$;
 
@@ -40,19 +40,19 @@ $\blacksquare$
 
 (1) 设 $x_0=p/q$ 为既约有理数, 则 $R\left(x_0\right)=1/q$. 在 $x_0$ 的任意邻域内, 既有无理数 $x$ 使得 $R\left(x\right)=0$, 又有 $x_0$ 本身. 故 $\sup{}R=1/q$, $\inf{}R=0$. 因此 $\omega_R\left(x_0\right)=1/q$.
 
-(2) 设 $x_0$ 为无理数. 对任意 $\varepsilon>0$, 满足 $1/q\ge\varepsilon$ 的正整数 $q$ 只有有限多个, 对应的既约有理数 $p/q$ 也只有有限多个. 因此在 $x_0$ 的某个足够小的邻域内, 其余有理点都满足 $1/q<\varepsilon$. 故 $\sup{}R-\inf{}R<\varepsilon$. 由 $\varepsilon$ 的任意性, $\omega_R\left(x_0\right)=0$. 由**定理 1.3 (连续的充要条件)**, 黎曼函数在无理点连续.
+(2) 设 $x_0$ 为无理数. 对任意 $\varepsilon>0$, 满足 $1/q\ge\varepsilon$ 的正整数 $q$ 只有有限多个, 对应的既约有理数 $p/q$ 也只有有限多个. 因此在 $x_0$ 的某个足够小的邻域内, 其余有理点都满足 $1/q<\varepsilon$. 故 $\sup{}R-\inf{}R<\varepsilon$. 由 $\varepsilon$ 的任意性, $\omega_R\left(x_0\right)=0$. 由**定理 1.3 (连续的充要条件)**, Riemann 函数在无理点连续.
 
 $\blacksquare$
 
 ## 5.2-1
 
-利用序列柯西收敛原理证明: 若 $\left\{a_n\right\}$ 收敛, 则 $\left\{\left|a_n\right|\right\}$ 收敛.
+利用序列 Cauchy 收敛原理证明: 若 $\left\{a_n\right\}$ 收敛, 则 $\left\{\left|a_n\right|\right\}$ 收敛.
 
 ### 解答 5.2-1
 
-设 $\lim_{n\to\infty}a_n=l$. 由**定理 2.2 (柯西收敛原理)**, 对任意 $\varepsilon>0$, 存在 $N$, 使得当 $m,n\ge{}N$ 时 $\left|a_n-a_m\right|<\varepsilon$.
+设 $\lim_{n\to\infty}a_n=l$. 由**定理 2.2 (Cauchy 收敛原理)**, 对任意 $\varepsilon>0$, 存在 $N$, 使得当 $m,n\ge{}N$ 时 $\left|a_n-a_m\right|<\varepsilon$.
 
-由三角不等式, $\left|\left|a_n\right|-\left|a_m\right|\right|\le\left|a_n-a_m\right|<\varepsilon$. 故 $\left\{\left|a_n\right|\right\}$ 满足柯西条件. 由**定理 2.2 (柯西收敛原理)**, $\left\{\left|a_n\right|\right\}$ 收敛.
+由三角不等式, $\left|\left|a_n\right|-\left|a_m\right|\right|\le\left|a_n-a_m\right|<\varepsilon$. 故 $\left\{\left|a_n\right|\right\}$ 满足 Cauchy 条件. 由**定理 2.2 (Cauchy 收敛原理)**, $\left\{\left|a_n\right|\right\}$ 收敛.
 
 $\blacksquare$
 
@@ -90,7 +90,7 @@ $\blacksquare$
 
 ## 5.2-6
 
-由柯西收敛原理证明下列序列收敛:
+由 Cauchy 收敛原理证明下列序列收敛:
 
 (1) $a_n=1-\frac12+\frac13-\cdots+\left(-1\right)^{n-1}\frac1n$;
 
@@ -98,9 +98,9 @@ $\blacksquare$
 
 ### 解答 5.2-6
 
-(1) 设 $m>n$. 则 $\left|a_m-a_n\right|\le\frac1{n+1}$. 对任意 $\varepsilon>0$, 取 $N>\frac1\varepsilon$, 则 $\left|a_m-a_n\right|<\varepsilon$. 由**定理 2.2 (柯西收敛原理)**, $\left\{a_n\right\}$ 收敛.
+(1) 设 $m>n$. 则 $\left|a_m-a_n\right|\le\frac1{n+1}$. 对任意 $\varepsilon>0$, 取 $N>\frac1\varepsilon$, 则 $\left|a_m-a_n\right|<\varepsilon$. 由**定理 2.2 (Cauchy 收敛原理)**, $\left\{a_n\right\}$ 收敛.
 
-(2) 设 $m>n$. 则 $\left|a_m-a_n\right|\le\frac1{\left(n+1\right)!}+\cdots+\frac1{m!}\le\frac1{2^n}$. 对任意 $\varepsilon>0$, 取 $N$ 使得 $2^N>\frac1\varepsilon$. 由**定理 2.2 (柯西收敛原理)**, $\left\{a_n\right\}$ 收敛.
+(2) 设 $m>n$. 则 $\left|a_m-a_n\right|\le\frac1{\left(n+1\right)!}+\cdots+\frac1{m!}\le\frac1{2^n}$. 对任意 $\varepsilon>0$, 取 $N$ 使得 $2^N>\frac1\varepsilon$. 由**定理 2.2 (Cauchy 收敛原理)**, $\left\{a_n\right\}$ 收敛.
 
 $\blacksquare$
 
@@ -196,7 +196,7 @@ $\blacksquare$
 
 ### 解答 5.3-5
 
-对任意 $x_1,x_2\in\mathbb{R}$, 由**定理 1.3 (拉格朗日中值定理)**,
+对任意 $x_1,x_2\in\mathbb{R}$, 由**定理 1.3 (Lagrange 中值定理)**,
 
 $$
 \left|\sin{}x_1-\sin{}x_2\right|=\left|\cos\xi\right|\cdot\left|x_1-x_2\right|\le\left|x_1-x_2\right|.
@@ -212,7 +212,7 @@ $\blacksquare$
 
 ### 解答 5.3-6
 
-由**定理 1.3 (拉格朗日中值定理)**, $\left|\cos{}x_1-\cos{}x_2\right|\le\left|x_1-x_2\right|$. 取 $\delta=\varepsilon$. 由一致连续的定义, $\cos{}x$ 在 $\mathbb{R}$ 上一致连续.
+由**定理 1.3 (Lagrange 中值定理)**, $\left|\cos{}x_1-\cos{}x_2\right|\le\left|x_1-x_2\right|$. 取 $\delta=\varepsilon$. 由一致连续的定义, $\cos{}x$ 在 $\mathbb{R}$ 上一致连续.
 
 $\blacksquare$
 
@@ -236,32 +236,32 @@ $\blacksquare$
 
 设 $f$ 在 $\left(a,b\right)$ 中满足 $\left|f\left(x_1\right)-f\left(x_2\right)\right|\le{}H\left|x_1-x_2\right|^\alpha$ ($0<\alpha\le1$). 证明:
 
-(1) 赫尔德连续的函数必一致连续;
+(1) Hölder 连续的函数必一致连续;
 
-(2) 若 $f$ 可导且导数有界, 则 $f$ 满足 $\alpha=1$ 的赫尔德条件.
+(2) 若 $f$ 可导且导数有界, 则 $f$ 满足 $\alpha=1$ 的 Hölder 条件.
 
 ### 解答 5.3-8
 
 (1) 对任意 $\varepsilon>0$, 取 $\delta=\left(\frac\varepsilon{}H\right)^{1/\alpha}$. 则 $\left|f\left(x_1\right)-f\left(x_2\right)\right|\le{}H\delta^\alpha=\varepsilon$. 由一致连续的定义, $f$ 一致连续.
 
-(2) 设 $\left|f'\left(x\right)\right|\le{}M$. 由**定理 1.3 (拉格朗日中值定理)**,
+(2) 设 $\left|f'\left(x\right)\right|\le{}M$. 由**定理 1.3 (Lagrange 中值定理)**,
 
 $$
 \left|f\left(x_1\right)-f\left(x_2\right)\right|=\left|f'\left(\xi\right)\right|\cdot\left|x_1-x_2\right|\le{}M\left|x_1-x_2\right|.
 $$
 
-此即 $\alpha=1$ 的赫尔德条件, $H=M$.
+此即 $\alpha=1$ 的 Hölder 条件, $H=M$.
 
 $\blacksquare$
 
 ## 6.1-2
 
-写出函数 $y=x$ 与 $y=x^2$ 在 $\left[0,1\right]$ 中的黎曼和 ($n$ 等分, 右端点), 并求 $n\to\infty$ 时的极限.
+写出函数 $y=x$ 与 $y=x^2$ 在 $\left[0,1\right]$ 中的 Riemann 和 ($n$ 等分, 右端点), 并求 $n\to\infty$ 时的极限.
 
 ### 解答 6.1-2
 
-对 $y=x$, 黎曼和为 $\frac1{n^2}\sum_{k=1}^nk=\frac{n+1}{2n}$. 由定积分的定义, $\int_0^1x\,\mathrm{d}x=\lim_{n\to\infty}\frac{n+1}{2n}=\frac12$.
+对 $y=x$, Riemann 和为 $\frac1{n^2}\sum_{k=1}^nk=\frac{n+1}{2n}$. 由定积分的定义, $\int_0^1x\,\mathrm{d}x=\lim_{n\to\infty}\frac{n+1}{2n}=\frac12$.
 
-对 $y=x^2$, 黎曼和为 $\frac1{n^3}\sum_{k=1}^nk^2=\frac{\left(n+1\right)\left(2n+1\right)}{6n^2}$. 故 $\int_0^1x^2\,\mathrm{d}x=\frac13$.
+对 $y=x^2$, Riemann 和为 $\frac1{n^3}\sum_{k=1}^nk^2=\frac{\left(n+1\right)\left(2n+1\right)}{6n^2}$. 故 $\int_0^1x^2\,\mathrm{d}x=\frac13$.
 
 $\blacksquare$

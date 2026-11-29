@@ -8,11 +8,11 @@
 > 
 > 若 $\left\{f_n\right\}$ 在区间 $X$ 上一致收敛于 $f$, 且每个 $f_n$ 连续, 则 $f$ 在 $X$ 上连续.
 
-> **定理 2.2 (魏尔斯特拉斯 M 判别法)**
+> **定理 2.2 (Weierstrass M 判别法)**
 > 
 > 若 $\left|u_n\left(x\right)\right|\le{}a_n$ 对一切 $x\in{}X$ 成立, 且 $\sum{}a_n$ 收敛, 则 $\sum{}u_n\left(x\right)$ 在 $X$ 上一致收敛.
 
-> **定理 2.4 (狄利克雷判别法)**
+> **定理 2.4 (Dirichlet 判别法)**
 > 
 > 若 $\sum{}a_n\left(x\right)$ 的部分和一致有界, $b_n\left(x\right)$ 单调且一致趋于零, 则 $\sum{}a_n\left(x\right)b_n\left(x\right)$ 一致收敛.
 
@@ -24,11 +24,11 @@
 > 
 > 若 $\sum{}u_n\left(x\right)$ 收敛, $u_n'\left(x\right)$ 连续, 且 $\sum{}u_n'\left(x\right)$ 一致收敛, 则 $S'\left(x\right)=\sum{}u_n'\left(x\right)$.
 
-> **定理 3.2 (收敛半径的柯西公式)**
+> **定理 3.2 (收敛半径的 Cauchy 公式)**
 > 
 > 幂级数 $\sum{}a_nx^n$ 的收敛半径 $R$ 满足 $\frac1R=\limsup_{n\to\infty}\sqrt[n]{\left|a_n\right|}$.
 
-> **定理 3.3 (收敛半径的达朗贝尔公式)**
+> **定理 3.3 (收敛半径的 d'Alembert 公式)**
 > 
 > 若 $a_n\ne0$ 且 $\lim_{n\to\infty}\left|\frac{a_n}{a_{n+1}}\right|=R$, 则收敛半径为 $R$.
 
@@ -42,7 +42,7 @@
 
 ### 解答 11.1-2
 
-记 $A_n=\lim_{x\to{}x_0}f_n\left(x\right)$. 由一致收敛性, $\left\{A_n\right\}$ 为柯西列, 设极限为 $A$. 再由三角不等式得 $\left|f\left(x\right)-A\right|<\varepsilon$. 故等式成立.
+记 $A_n=\lim_{x\to{}x_0}f_n\left(x\right)$. 由一致收敛性, $\left\{A_n\right\}$ 为 Cauchy 列, 设极限为 $A$. 再由三角不等式得 $\left|f\left(x\right)-A\right|<\varepsilon$. 故等式成立.
 
 $\blacksquare$
 
@@ -82,7 +82,7 @@ $\blacksquare$
 
 ### 解答 11.2-1-2
 
-令 $a_n=\left(-1\right)^{n+1}$, $b_n=\frac1{x^2+n}$. 部分和一致有界, $b_n$ 单调且 $\left|b_n\right|\le\frac1n\to0$ 一致. 由**定理 2.4 (狄利克雷判别法)**, 一致收敛.
+令 $a_n=\left(-1\right)^{n+1}$, $b_n=\frac1{x^2+n}$. 部分和一致有界, $b_n$ 单调且 $\left|b_n\right|\le\frac1n\to0$ 一致. 由**定理 2.4 (Dirichlet 判别法)**, 一致收敛.
 
 $\blacksquare$
 
@@ -102,7 +102,7 @@ $\blacksquare$
 
 ### 解答 11.2-1-6
 
-因 $\left|\frac1{n^2+x^2}\right|\le\frac1{n^2}$, 及**定理 2.2 (魏尔斯特拉斯 M 判别法)**, 一致收敛.
+因 $\left|\frac1{n^2+x^2}\right|\le\frac1{n^2}$, 及**定理 2.2 (Weierstrass M 判别法)**, 一致收敛.
 
 $\blacksquare$
 
@@ -112,7 +112,7 @@ $\blacksquare$
 
 ### 解答 11.2-9
 
-(i) 在 $\left[a,b\right]$ 上, $b_n=\frac1n+\frac{x^2}{n^2}$ 单调且 $\le\frac1n+\frac{C}{n^2}\to0$ 一致. 由**定理 2.4 (狄利克雷判别法)**, 一致收敛.
+(i) 在 $\left[a,b\right]$ 上, $b_n=\frac1n+\frac{x^2}{n^2}$ 单调且 $\le\frac1n+\frac{C}{n^2}\to0$ 一致. 由**定理 2.4 (Dirichlet 判别法)**, 一致收敛.
 
 (ii) 在 $\mathbb{R}$ 上, $\sup_{x\in\mathbb{R}}\frac{x^2}{n^2}=+\infty$, 通项不一致趋于零. 故不一致收敛.
 
@@ -124,7 +124,7 @@ $\blacksquare$
 
 ### 解答 11.2-1-10
 
-令 $t=x^2\ge0$, $\max_{t\ge0}te^{-nt}=\frac1{en}\to0$ 一致. 由**定理 2.4 (狄利克雷判别法)**, 一致收敛.
+令 $t=x^2\ge0$, $\max_{t\ge0}te^{-nt}=\frac1{en}\to0$ 一致. 由**定理 2.4 (Dirichlet 判别法)**, 一致收敛.
 
 $\blacksquare$
 
@@ -134,7 +134,7 @@ $\blacksquare$
 
 ### 解答 11.2-11
 
-$\sin{}x\sum_{k=1}^N\sin{}kx$ 一致有界. $b_n=\frac{\sin{}x}{\sqrt{n^2+x^2}}\le\frac1n\to0$ 一致. 由**定理 2.4 (狄利克雷判别法)**, 一致收敛.
+$\sin{}x\sum_{k=1}^N\sin{}kx$ 一致有界. $b_n=\frac{\sin{}x}{\sqrt{n^2+x^2}}\le\frac1n\to0$ 一致. 由**定理 2.4 (Dirichlet 判别法)**, 一致收敛.
 
 $\blacksquare$
 
@@ -144,7 +144,7 @@ $\blacksquare$
 
 ### 解答 11.2-5
 
-逐项求导得 $u_n'\left(x\right)=\left(\frac23\right)^n\cos\frac{x}{3^n}$. 因 $\left|u_n'\left(x\right)\right|\le\left(\frac23\right)^n$, 及**定理 2.2 (魏尔斯特拉斯 M 判别法)**, 求导级数一致收敛. 由**定理 2.7 (逐项求导定理)**, $f'\left(x\right)=\sum\left(\frac23\right)^n\cos\frac{x}{3^n}$. 由**定理 2.5 (和函数的连续性)**, $f'\left(x\right)$ 连续.
+逐项求导得 $u_n'\left(x\right)=\left(\frac23\right)^n\cos\frac{x}{3^n}$. 因 $\left|u_n'\left(x\right)\right|\le\left(\frac23\right)^n$, 及**定理 2.2 (Weierstrass M 判别法)**, 求导级数一致收敛. 由**定理 2.7 (逐项求导定理)**, $f'\left(x\right)=\sum\left(\frac23\right)^n\cos\frac{x}{3^n}$. 由**定理 2.5 (和函数的连续性)**, $f'\left(x\right)$ 连续.
 
 $\blacksquare$
 
@@ -154,7 +154,7 @@ $\blacksquare$
 
 ### 解答 11.2-6
 
-对任意 $a>1$, 在 $\left[a,+\infty\right)$ 上, $\left|\frac{\ln{}n}{n^x}\right|\le\frac{\ln{}n}{n^a}$, 而 $\sum\frac{\ln{}n}{n^a}$ 收敛. 由**定理 2.2 (魏尔斯特拉斯 M 判别法)** 与**定理 2.7 (逐项求导定理)**, $\zeta'\left(x\right)=-\sum\frac{\ln{}n}{n^x}$.
+对任意 $a>1$, 在 $\left[a,+\infty\right)$ 上, $\left|\frac{\ln{}n}{n^x}\right|\le\frac{\ln{}n}{n^a}$, 而 $\sum\frac{\ln{}n}{n^a}$ 收敛. 由**定理 2.2 (Weierstrass M 判别法)** 与**定理 2.7 (逐项求导定理)**, $\zeta'\left(x\right)=-\sum\frac{\ln{}n}{n^x}$.
 
 $\blacksquare$
 
@@ -164,7 +164,7 @@ $\blacksquare$
 
 ### 解答 11.3-1-1
 
-$\left|\frac{a_n}{a_{n+1}}\right|=\frac{n+1}3\to+\infty$. 由**定理 3.3 (收敛半径的达朗贝尔公式)**, $R=+\infty$.
+$\left|\frac{a_n}{a_{n+1}}\right|=\frac{n+1}3\to+\infty$. 由**定理 3.3 (收敛半径的 d'Alembert 公式)**, $R=+\infty$.
 
 $\blacksquare$
 
@@ -174,7 +174,7 @@ $\blacksquare$
 
 ### 解答 11.3-1-2
 
-$\left|\frac{a_n}{a_{n+1}}\right|=\frac{2n}{n+1}\to2$. 由**定理 3.3 (收敛半径的达朗贝尔公式)**, $R=2$.
+$\left|\frac{a_n}{a_{n+1}}\right|=\frac{2n}{n+1}\to2$. 由**定理 3.3 (收敛半径的 d'Alembert 公式)**, $R=2$.
 
 $\blacksquare$
 
@@ -184,6 +184,6 @@ $\blacksquare$
 
 ### 解答 11.3-1-3
 
-$\left|\frac{a_n}{a_{n+1}}\right|=2\left(2n+1\right)\to+\infty$. 由**定理 3.3 (收敛半径的达朗贝尔公式)**, $R=+\infty$.
+$\left|\frac{a_n}{a_{n+1}}\right|=2\left(2n+1\right)\to+\infty$. 由**定理 3.3 (收敛半径的 d'Alembert 公式)**, $R=+\infty$.
 
 $\blacksquare$

@@ -4,11 +4,11 @@
 > 
 > 设 $f\left(x,y\right)$ 与 $f_y\left(x,y\right)$ 连续, 则 $I\left(y\right)=\int_a^bf\left(x,y\right)\mathrm{d}x$ 可导, 且 $I'\left(y\right)=\int_a^bf_y\left(x,y\right)\mathrm{d}x$. 若积分限依赖于 $y$, 则补上边界项: $I'\left(y\right)=f\left(b\left(y\right),y\right)b'\left(y\right)-f\left(a\left(y\right),y\right)a'\left(y\right)+\int_{a\left(y\right)}^{b\left(y\right)}f_y\left(x,y\right)\mathrm{d}x$.
 
-> **定理 4.3 (魏尔斯特拉斯判别法)**
+> **定理 4.3 (Weierstrass 判别法)**
 > 
 > 若 $\left|f\left(x,y\right)\right|\le{}F\left(x\right)$ 且瑕积分 $\int_a^bF\left(x\right)\mathrm{d}x$ 收敛, 则 $\int_a^bf\left(x,y\right)\mathrm{d}x$ 关于 $y$ 一致收敛.
 
-> **定理 4.4 (阿贝尔判别法)**
+> **定理 4.4 (Abel 判别法)**
 > 
 > 若 $\int_a^{+\infty}f\left(x,y\right)\mathrm{d}x$ 一致收敛, $g\left(x,y\right)$ 关于 $x$ 单调且一致有界, 则 $\int_a^{+\infty}fg\,\mathrm{d}x$ 一致收敛.
 
@@ -26,7 +26,7 @@
 
 ### 解答 12.4-1-5
 
-因 $\left|e^{-x^2y^2}\cos{}x\right|\le{}e^{-x^2y_0^2}$, 及**定理 4.3 (魏尔斯特拉斯判别法)**, 一致收敛.
+因 $\left|e^{-x^2y^2}\cos{}x\right|\le{}e^{-x^2y_0^2}$, 及**定理 4.3 (Weierstrass 判别法)**, 一致收敛.
 
 $\blacksquare$
 
@@ -46,7 +46,7 @@ $\blacksquare$
 
 ### 解答 12.4-2-2
 
-利用三角恒等式及**例 4.5 (狄利克雷积分)**, 得 $I=\begin{cases}0,&\alpha<\beta\\\frac\pi4,&\alpha=\beta\\\frac\pi2,&\alpha>\beta\end{cases}$.
+利用三角恒等式及**例 4.5 (Dirichlet 积分)**, 得 $I=\begin{cases}0,&\alpha<\beta\\\frac\pi4,&\alpha=\beta\\\frac\pi2,&\alpha>\beta\end{cases}$.
 
 $\blacksquare$
 
@@ -62,7 +62,7 @@ $\blacksquare$
 
 ## 12.4-5
 
-证明迪尼定理: 若 $u_n\left(x\right)\ge0$ 连续, $\sum{}u_n\left(x\right)$ 点态收敛于连续函数 $S\left(x\right)$, 则一致收敛.
+证明 Dini 定理: 若 $u_n\left(x\right)\ge0$ 连续, $\sum{}u_n\left(x\right)$ 点态收敛于连续函数 $S\left(x\right)$, 则一致收敛.
 
 ### 解答 12.4-5
 
@@ -76,7 +76,7 @@ $\blacksquare$
 
 ### 解答 12.5-1-1
 
-(i) 因 $\left|\frac{\sin{}x}{x^\alpha}\right|\le{}x^{1-\alpha_0}$, 及**定理 4.3 (魏尔斯特拉斯判别法)**, 一致收敛.
+(i) 因 $\left|\frac{\sin{}x}{x^\alpha}\right|\le{}x^{1-\alpha_0}$, 及**定理 4.3 (Weierstrass 判别法)**, 一致收敛.
 
 (ii) 取 $\alpha_n=2-\frac1n$, 则 $\int_0^{1/n}\frac{\sin{}x}{x^{\alpha_n}}\mathrm{d}x\to1\ne0$. 故在 $\alpha<2$ 上不一致收敛.
 
@@ -88,7 +88,7 @@ $\blacksquare$
 
 ### 解答 12.5-1-2
 
-(i) 因 $x^{p-1}\le{}x^{p_0-1}$, 及**定理 4.3 (魏尔斯特拉斯判别法)**, 一致收敛.
+(i) 因 $x^{p-1}\le{}x^{p_0-1}$, 及**定理 4.3 (Weierstrass 判别法)**, 一致收敛.
 
 (ii) 取 $p_n=\frac1n$, 则 $\int_0^{1/n}x^{p_n-1}\mathrm{d}x\to1\ne0$. 故在 $p>0$ 上不一致收敛.
 
@@ -110,7 +110,7 @@ $\blacksquare$
 
 ### 解答 12.6-1-1
 
-由**命题 (伽马与贝塔的积分形式)**, $a=\frac32$, $b=\frac12$. 由伽马函数的定义, $\Gamma\left(\frac32\right)=\frac{\sqrt\pi}2$, $\Gamma\left(\frac12\right)=\sqrt\pi$. 故原式 $=4\cdot\frac{\pi}2=2\pi$.
+由**命题 ($\Gamma$ 与 $\mathrm{B}$ 的积分形式)**, $a=\frac32$, $b=\frac12$. 由 $\Gamma$ 函数的定义, $\Gamma\left(\frac32\right)=\frac{\sqrt\pi}2$, $\Gamma\left(\frac12\right)=\sqrt\pi$. 故原式 $=4\cdot\frac{\pi}2=2\pi$.
 
 $\blacksquare$
 
@@ -120,7 +120,7 @@ $\blacksquare$
 
 ### 解答 12.6-1-2
 
-代换 $t=\alpha{}x$, 由伽马函数的定义, 得 $\sqrt{\frac\pi\alpha}$.
+代换 $t=\alpha{}x$, 由 $\Gamma$ 函数的定义, 得 $\sqrt{\frac\pi\alpha}$.
 
 $\blacksquare$
 
@@ -140,7 +140,7 @@ $\blacksquare$
 
 ### 解答 12.6-1-4
 
-由**命题 (伽马与贝塔的积分形式)**, $=\frac12\Beta\left(\frac72,\frac52\right)=\frac{3\pi}{512}$.
+由**命题 ($\Gamma$ 与 $\mathrm{B}$ 的积分形式)**, $=\frac12\Beta\left(\frac72,\frac52\right)=\frac{3\pi}{512}$.
 
 $\blacksquare$
 
@@ -170,6 +170,6 @@ $\blacksquare$
 
 ### 解答 12.6-2
 
-取 $\alpha_n=\frac1n\to0+$, 则 $\int_0^{1/n}t^{\alpha_n-1}e^{-t}\mathrm{d}t\to1\ne0$. 故不满足一致收敛的柯西条件.
+取 $\alpha_n=\frac1n\to0+$, 则 $\int_0^{1/n}t^{\alpha_n-1}e^{-t}\mathrm{d}t\to1\ne0$. 故不满足一致收敛的 Cauchy 条件.
 
 $\blacksquare$

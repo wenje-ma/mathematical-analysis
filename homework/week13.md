@@ -4,7 +4,7 @@
 > 
 > $E$ 可求面积的充要条件是 $\partial{}E$ 为零面积集合. 特别地, 边界为逐段光滑曲线的有界区域可求面积.
 
-> **定理 1.3 (拉格朗日中值定理)**
+> **定理 1.3 (Lagrange 中值定理)**
 > 
 > 设 $y=f\left(x\right)$ 在 $\left[a,b\right]$ 上连续, 在 $\left(a,b\right)$ 内可导. 则存在 $c\in\left(a,b\right)$, 使得 $f'\left(c\right)=\frac{f\left(b\right)-f\left(a\right)}{b-a}$.
 
@@ -18,11 +18,11 @@
 
 > **引理 2.1 (分点加密的效应)**
 > 
-> 设 $T'$ 是由分割 $T$ 增加有限个分点而形成的分割, 则达布小和不减, 达布大和不增.
+> 设 $T'$ 是由分割 $T$ 增加有限个分点而形成的分割, 则 Darboux 小和不减, Darboux 大和不增.
 
 > **定理 2.2 (可积的充要条件)**
 > 
-> 设 $f$ 在 $\left[a,b\right]$ 上有界. 则 $f$ 黎曼可积的充要条件是 $\lim_{\lambda\left(T\right)\to0}\left[D\left(T\right)-d\left(T\right)\right]=0$.
+> 设 $f$ 在 $\left[a,b\right]$ 上有界. 则 $f$ Riemann 可积的充要条件是 $\lim_{\lambda\left(T\right)\to0}\left[D\left(T\right)-d\left(T\right)\right]=0$.
 
 ## 6.1-3
 
@@ -46,7 +46,7 @@ $\blacksquare$
 
 ### 解答 6.1-5
 
-必要性: 设 $f$ 可积, 积分为 $I$. 对任意 $\varepsilon>0$, 由定积分的定义, 当 $\lambda\left(T\right)$ 充分小时, 任意黎曼和都接近 $I$. 取 $\xi_i^*$ 接近 $m_i$, 得 $\left|\sum{}m_i\Delta{}x_i-I\right|<2\varepsilon$. 同理 $\left|\sum{}M_i\Delta{}x_i-I\right|<2\varepsilon$.
+必要性: 设 $f$ 可积, 积分为 $I$. 对任意 $\varepsilon>0$, 由定积分的定义, 当 $\lambda\left(T\right)$ 充分小时, 任意 Riemann 和都接近 $I$. 取 $\xi_i^*$ 接近 $m_i$, 得 $\left|\sum{}m_i\Delta{}x_i-I\right|<2\varepsilon$. 同理 $\left|\sum{}M_i\Delta{}x_i-I\right|<2\varepsilon$.
 
 充分性: 设两极限均为 $I$. 对任意中间点 $\xi_i$, $m_i\le{}f\left(\xi_i\right)\le{}M_i$. 由夹逼定理, $\sum{}f\left(\xi_i\right)\Delta{}x_i\to{}I$. 由定积分的定义, $f$ 可积.
 
@@ -80,7 +80,7 @@ $$
 F\left(b\right)-F\left(a\right)=\sum_{k=1}^n\left[F\left(x_k\right)-F\left(x_{k-1}\right)\right].
 $$
 
-在每个小区间上, 由**定理 1.3 (拉格朗日中值定理)**, 存在 $\xi_k\in\left(x_{k-1},x_k\right)$ 使得
+在每个小区间上, 由**定理 1.3 (Lagrange 中值定理)**, 存在 $\xi_k\in\left(x_{k-1},x_k\right)$ 使得
 
 $$
 F\left(x_k\right)-F\left(x_{k-1}\right)=f\left(\xi_k\right)\Delta{}x_k.

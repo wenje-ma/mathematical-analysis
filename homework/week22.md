@@ -1,6 +1,6 @@
 # week22
 
-> **定理 1.1 (柯西收敛原理)**
+> **定理 1.1 (Cauchy 收敛原理)**
 > 
 > $\int_a^{+\infty}f\left(x\right)\mathrm{d}x$ 收敛的充要条件是: 对任意 $\varepsilon>0$, 存在 $X>0$, 使 $\left|\int_{A'}^{A''}f\left(x\right)\mathrm{d}x\right|<\varepsilon$ ($A',A''>X$).
 
@@ -8,7 +8,7 @@
 > 
 > 若 $0\le{}f\left(x\right)\le{}g\left(x\right)$ ($x\ge{}X_0$), 则 $\int{}g$ 收敛蕴含 $\int{}f$ 收敛, $\int{}f$ 发散蕴含 $\int{}g$ 发散.
 
-> **定理 1.6 (狄利克雷判别法)**
+> **定理 1.6 (Dirichlet 判别法)**
 > 
 > 若 $f\left(x\right)$ 单调趋于零, 且 $\int_a^Ag\left(x\right)\mathrm{d}x$ 对任意 $A$ 有界, 则 $\int_a^{+\infty}f\left(x\right)g\left(x\right)\mathrm{d}x$ 收敛.
 
@@ -68,21 +68,21 @@ $\blacksquare$
 
 ## 12.2-4-1
 
-判断 $\int_0^2\frac{\mathrm{d}x}{x-1}$ 是否在柯西主值意义下收敛.
+判断 $\int_0^2\frac{\mathrm{d}x}{x-1}$ 是否在 Cauchy 主值意义下收敛.
 
 ### 解答 12.2-4-1
 
-由柯西主值的定义, $\mathrm{CPV}=\lim_{\eta\to0+}\left(\ln\eta-\ln1+\ln1-\ln\eta\right)=0$. 收敛且主值为 $0$.
+由 Cauchy 主值的定义, $\mathrm{CPV}=\lim_{\eta\to0+}\left(\ln\eta-\ln1+\ln1-\ln\eta\right)=0$. 收敛且主值为 $0$.
 
 $\blacksquare$
 
 ## 12.2-4-2
 
-判断 $\int_{1/2}^2\frac{\mathrm{d}x}{x\ln{}x}$ 是否在柯西主值意义下收敛.
+判断 $\int_{1/2}^2\frac{\mathrm{d}x}{x\ln{}x}$ 是否在 Cauchy 主值意义下收敛.
 
 ### 解答 12.2-4-2
 
-由柯西主值的定义, 主值 $=\lim_{\eta\to0+}\ln\frac{-\ln\left(1-\eta\right)}{\ln\left(1+\eta\right)}=\ln1=0$. 收敛且主值为 $0$.
+由 Cauchy 主值的定义, 主值 $=\lim_{\eta\to0+}\ln\frac{-\ln\left(1-\eta\right)}{\ln\left(1+\eta\right)}=\ln1=0$. 收敛且主值为 $0$.
 
 $\blacksquare$
 
@@ -156,7 +156,7 @@ $\blacksquare$
 
 ### 解答 12.4-1-1
 
-因 $e^{-\alpha{}x^2}\le{}e^{-\alpha_0x^2}$, 及**定理 4.3 (魏尔斯特拉斯判别法)**, 一致收敛.
+因 $e^{-\alpha{}x^2}\le{}e^{-\alpha_0x^2}$, 及**定理 4.3 (Weierstrass 判别法)**, 一致收敛.
 
 $\blacksquare$
 
@@ -166,6 +166,6 @@ $\blacksquare$
 
 ### 解答 12.4-1-3
 
-$\int_1^{+\infty}\frac{\cos{}x}{x}\mathrm{d}x$ 收敛且不含 $y$, $e^{-xy}$ 单调且一致有界. 由**定理 4.4 (阿贝尔判别法)**, 一致收敛.
+$\int_1^{+\infty}\frac{\cos{}x}{x}\mathrm{d}x$ 收敛且不含 $y$, $e^{-xy}$ 单调且一致有界. 由**定理 4.4 (Abel 判别法)**, 一致收敛.
 
 $\blacksquare$
