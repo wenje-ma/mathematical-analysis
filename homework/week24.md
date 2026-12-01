@@ -18,13 +18,13 @@
 
 ### 解答 13.1-1
 
-由内积与范数的定义 及积分的线性性, $\left\langle{}f,g\right\rangle=\left\langle{}g,f\right\rangle$, $\left\langle\lambda{}f+\mu{}g,h\right\rangle=\lambda\left\langle{}f,h\right\rangle+\mu\left\langle{}g,h\right\rangle$.
+由内积与范数的定义 及积分的线性性, $\left\lang{}f,g\right\rang=\left\lang{}g,f\right\rang$, $\left\lang\lambda{}f+\mu{}g,h\right\rang=\lambda\left\lang{}f,h\right\rang+\mu\left\lang{}g,h\right\rang$.
 
 $\blacksquare$
 
 ## 13.1-2
 
-证明 Cauchy-Schwarz 不等式: $\left|\left\langle{}f,g\right\rangle\right|\le\left|f\right|\cdot\left|g\right|$.
+证明 Cauchy-Schwarz 不等式: $\left|\left\lang{}f,g\right\rang\right|\le\left|f\right|\cdot\left|g\right|$.
 
 ### 解答 13.1-2
 
