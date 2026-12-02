@@ -6,7 +6,7 @@
 
 ## 13.1-2
 
-证明 Cauchy-Schwarz 不等式: $|\lang{}f,g\rang|\le|f|\cdot|g|$.
+证明 Cauchy-Schwarz 不等式: $\left|\lang{}f,g\rang\right|\le\left|f\right|\cdot\left|g\right|$.
 
 ## 13.1-3
 
@@ -38,11 +38,11 @@
 
 ## 13.3-3
 
-求 $f(x)=(\pi-|x|)^2$ 的 Fourier 级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
+求 $f(x)=(\pi-\left|x\right|)^2$ 的 Fourier 级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
 
 ## 13.3-4
 
-利用 $f(x)=x^2$ ($|x|\le\pi$) 的 Fourier 级数求 $\sum\frac{(-1)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
+利用 $f(x)=x^2$ ($\left|x\right|\le\pi$) 的 Fourier 级数求 $\sum\frac{(-1)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
 
 ## 13.4-1
 
@@ -58,4 +58,4 @@
 
 ## 13.4-7
 
-利用 $f(x)=|x|$ 的 Parseval 等式求 $\sum\frac1{(2n-1)^4}$.
+利用 $f(x)=\left|x\right|$ 的 Parseval 等式求 $\sum\frac1{(2n-1)^4}$.

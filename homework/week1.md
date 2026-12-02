@@ -19,7 +19,7 @@ $$
 设
 
 $$
-E_1=\{x:|x-a|>r_1\},\quad{}E_2=\{x:|x-b|<{}r_2\}.
+E_1=\{x:\left|x-a\right|>r_1\},\quad{}E_2=\{x:\left|x-b\right|<{}r_2\}.
 $$
 
 问 $a,b,r_1,r_2$ 满足怎样的条件使 $E_1\cap{}E_2\ne\emptyset$?
@@ -28,13 +28,13 @@ $$
 
 解下列不等式:
 
-(1) $|x^2-1|<8$;
+(1) $\left|x^2-1\right|<8$;
 
-(2) $|x-1|<|x|$;
+(2) $\left|x-1\right|<\left|x\right|$;
 
-(3) $|x-1|<|x+1|$;
+(3) $\left|x-1\right|<\left|x+1\right|$;
 
-(4) $|x+2|<1$.
+(4) $\left|x+2\right|<1$.
 
 ## 1.1-9
 
@@ -43,13 +43,13 @@ $$
 (1)
 
 $$
-|a+2b+c|\le|a+b|+|b+c|;
+\left|a+2b+c\right|\le\left|a+b\right|+\left|b+c\right|;
 $$
 
 (2)
 
 $$
-|a-b|\ge||a-c|-|b-c||.
+\left|a-b\right|\ge\left|\left|a-c\right|-\left|b-c\right|\right|.
 $$
 
 ## 1.1-11
@@ -113,10 +113,10 @@ $$
 设 $f:[a,b]\to[a,b]$ 是满足下列条件的一个函数:
 
 $$
-|f(x_1)-f(x_2)|\le{}k|x_1-x_2|,\quad\forall{}x_1,x_2\in[a,b],
+\left|f(x_1)-f(x_2)\right|\le{}k\left|x_1-x_2\right|,\quad\forall{}x_1,x_2\in[a,b],
 $$
 
-其中 $k<1$ 为常数. 又设存在一点 $c\in(a,b)$ 使 $f(c)=c$. 证明: $|f_n(x)-c|\le{}k^n(b-a)$, 其中 $f_n$ 为 $f$ 的 $n$ 重复合函数.
+其中 $k<1$ 为常数. 又设存在一点 $c\in(a,b)$ 使 $f(c)=c$. 证明: $\left|f_n(x)-c\right|\le{}k^n(b-a)$, 其中 $f_n$ 为 $f$ 的 $n$ 重复合函数.
 
 ## 1.2-10
 

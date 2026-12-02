@@ -6,7 +6,7 @@
 
 ## 10.2-7
 
-若 $\sum{}a_n^2$ 与 $\sum{}b_n^2$ 都收敛, 证明下列级数均收敛: $\sum|a_nb_n|$; $\sum(a_n+b_n)^2$; $\sum\frac{|a_n|}{n}$.
+若 $\sum{}a_n^2$ 与 $\sum{}b_n^2$ 都收敛, 证明下列级数均收敛: $\sum\left|a_nb_n\right|$; $\sum(a_n+b_n)^2$; $\sum\frac{\left|a_n\right|}{n}$.
 
 ## 10.3-2
 
@@ -42,11 +42,11 @@
 
 ## 10.4-3
 
-设 $|\alpha_n|<\frac\pi4$, $\sum|\alpha_n|$ 收敛, 证明 $\prod\tan(\frac\pi4+\alpha_n)$ 绝对收敛.
+设 $\left|\alpha_n\right|<\frac\pi4$, $\sum\left|\alpha_n\right|$ 收敛, 证明 $\prod\tan(\frac\pi4+\alpha_n)$ 绝对收敛.
 
 ## 10.4-5
 
-证明: 若 $\prod(1+|\alpha_n|)$ 收敛, 则 $\prod(1+\alpha_n)$ 收敛.
+证明: 若 $\prod(1+\left|\alpha_n\right|)$ 收敛, 则 $\prod(1+\alpha_n)$ 收敛.
 
 ## 11.1-1-1
 

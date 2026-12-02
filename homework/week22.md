@@ -46,11 +46,11 @@
 
 ## 12.3-4-1
 
-计算 $I(r)=\int_0^\pi\ln(1-2r\cos{}x+r^2)\mathrm{d}x$ ($|r|<1$).
+计算 $I(r)=\int_0^\pi\ln(1-2r\cos{}x+r^2)\mathrm{d}x$ ($\left|r\right|<1$).
 
 ## 12.3-6
 
-设 $I(\alpha)=\int_0^{2\pi}\ln(1-\alpha\cos\theta)\mathrm{d}\theta$ ($|\alpha|<1$). 证明 $I'(\alpha)=\frac{2\pi(\sqrt{1-\alpha^2}-1)}{\alpha\sqrt{1-\alpha^2}}$ 并推出 $I(\alpha)=2\pi\ln\frac{1+\sqrt{1-\alpha^2}}2$.
+设 $I(\alpha)=\int_0^{2\pi}\ln(1-\alpha\cos\theta)\mathrm{d}\theta$ ($\left|\alpha\right|<1$). 证明 $I'(\alpha)=\frac{2\pi(\sqrt{1-\alpha^2}-1)}{\alpha\sqrt{1-\alpha^2}}$ 并推出 $I(\alpha)=2\pi\ln\frac{1+\sqrt{1-\alpha^2}}2$.
 
 ## 12.4-1-1
 

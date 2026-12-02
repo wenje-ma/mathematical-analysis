@@ -34,7 +34,7 @@
 
 ## 6.2-6
 
-证明: 若 $f$ 在 $[a,b]$ 上可积, 则 $|f|$ 可积, 且 $|\int_a^bf(x)\,\mathrm{d}x|\le\int_a^b|f(x)|\,\mathrm{d}x$.
+证明: 若 $f$ 在 $[a,b]$ 上可积, 则 $\left|f\right|$ 可积, 且 $\left|\int_a^bf(x)\,\mathrm{d}x\right|\le\int_a^b\left|f(x)\right|\,\mathrm{d}x$.
 
 ## 8.1-2
 
@@ -50,7 +50,7 @@
 
 ## 8.1-5
 
-设 $f$ 在 $D$ 上可积. 证明 $|f|$ 在 $D$ 上也可积.
+设 $f$ 在 $D$ 上可积. 证明 $\left|f\right|$ 在 $D$ 上也可积.
 
 ## 8.1-8
 

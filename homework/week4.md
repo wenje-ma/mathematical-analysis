@@ -48,7 +48,7 @@ $$
 
 ## 1.7-2-2
 
-试用 $\varepsilon$-$\delta$ 语言证明: 若 $y=f(x)$ 在 $a$ 点连续, 则 $y=|f(x)|$ 在 $a$ 点连续.
+试用 $\varepsilon$-$\delta$ 语言证明: 若 $y=f(x)$ 在 $a$ 点连续, 则 $y=\left|f(x)\right|$ 在 $a$ 点连续.
 
 ## 1.7-3
 

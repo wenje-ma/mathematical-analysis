@@ -44,7 +44,7 @@
 
 (2) $y=\cos{}x\cdot\operatorname{sgn}x$;
 
-(3) $y=\frac{|x|}{x}\cdot\frac1{1+x^n}$.
+(3) $y=\frac{\left|x\right|}{x}\cdot\frac1{1+x^n}$.
 
 ## 1.5-7
 
@@ -56,7 +56,7 @@
 
 ## 1.6-2
 
-用 $\varepsilon$-$\delta$ 语言证明: 若 $\lim_{x\to{}a}f(x)=l$ 且 $l>0$, 则存在 $\delta>0$, 使得 $f(x)>\frac{l}2$, 只要 $0<|x-a|<\delta$.
+用 $\varepsilon$-$\delta$ 语言证明: 若 $\lim_{x\to{}a}f(x)=l$ 且 $l>0$, 则存在 $\delta>0$, 使得 $f(x)>\frac{l}2$, 只要 $0<\left|x-a\right|<\delta$.
 
 ## 1.6-3
 
