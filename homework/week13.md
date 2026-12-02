@@ -2,39 +2,39 @@
 
 ## 6.1-3
 
-设 $x=\varphi\left(y\right)$ 在 $\left[c,d\right]$ 上连续且 $\varphi\left(y\right)>0$. 试用定积分表示所围面积; 又设 $c\ge0$, $\varphi$ 严格递增, 求 $\int_c^d\varphi\left(y\right)\,\mathrm{d}y+\int_a^b\psi\left(x\right)\,\mathrm{d}x$.
+设 $x=\varphi(y)$ 在 $[c,d]$ 上连续且 $\varphi(y)>0$. 试用定积分表示所围面积; 又设 $c\ge0$, $\varphi$ 严格递增, 求 $\int_c^d\varphi(y)\,\mathrm{d}y+\int_a^b\psi(x)\,\mathrm{d}x$.
 
 ## 6.1-5
 
-证明: $f$ 在 $\left[a,b\right]$ 上可积的充要条件是 $\lim_{\lambda\to0}\sum{}m_i\Delta{}x_i$ 与 $\lim_{\lambda\to0}\sum{}M_i\Delta{}x_i$ 存在且相等.
+证明: $f$ 在 $[a,b]$ 上可积的充要条件是 $\lim_{\lambda\to0}\sum{}m_i\Delta{}x_i$ 与 $\lim_{\lambda\to0}\sum{}M_i\Delta{}x_i$ 存在且相等.
 
 ## 6.1-6
 
 证明下列不等式:
 
-(1) $\frac\pi2\le\int_0^{\pi/2}\left(1+\sin{}x\right)\,\mathrm{d}x\le\pi$;
+(1) $\frac\pi2\le\int_0^{\pi/2}(1+\sin{}x)\,\mathrm{d}x\le\pi$;
 
 (2) $\sqrt2\le\int_0^1\sqrt{2+x-x^2}\,\mathrm{d}x\le\frac32$.
 
 ## 6.1-8
 
-设 $F$ 在 $\left[a,b\right]$ 上连续, 在 $\left(a,b\right)$ 内可导, $F'\left(x\right)=f\left(x\right)$, 且 $f$ 可积. 证明 $\int_a^bf\left(x\right)\,\mathrm{d}x=F\left(b\right)-F\left(a\right)$.
+设 $F$ 在 $[a,b]$ 上连续, 在 $(a,b)$ 内可导, $F'(x)=f(x)$, 且 $f$ 可积. 证明 $\int_a^bf(x)\,\mathrm{d}x=F(b)-F(a)$.
 
 ## 6.2-1
 
-设 $f$ 在 $\left[a,b\right]$ 上可积, 又设 $\left[c,d\right]\subset\left[a,b\right]$. 证明: $f$ 在 $\left[c,d\right]$ 上也可积.
+设 $f$ 在 $[a,b]$ 上可积, 又设 $[c,d]\subset[a,b]$. 证明: $f$ 在 $[c,d]$ 上也可积.
 
 ## 6.2-2
 
-设 $f$ 与 $g$ 均在 $\left[a,b\right]$ 中可积. 证明: $f\cdot{}g$ 在 $\left[a,b\right]$ 中可积.
+设 $f$ 与 $g$ 均在 $[a,b]$ 中可积. 证明: $f\cdot{}g$ 在 $[a,b]$ 中可积.
 
 ## 6.2-4
 
-设 $f$ 在 $\left[a,b\right]$ 上连续且 $f\left(x\right)\ge0$. 证明: 当且仅当 $f\equiv0$ 时, $\int_a^bf\left(x\right)\,\mathrm{d}x=0$.
+设 $f$ 在 $[a,b]$ 上连续且 $f(x)\ge0$. 证明: 当且仅当 $f\equiv0$ 时, $\int_a^bf(x)\,\mathrm{d}x=0$.
 
 ## 6.2-6
 
-证明: 若 $f$ 在 $\left[a,b\right]$ 上可积, 则 $\left|f\right|$ 可积, 且 $\left|\int_a^bf\left(x\right)\,\mathrm{d}x\right|\le\int_a^b\left|f\left(x\right)\right|\,\mathrm{d}x$.
+证明: 若 $f$ 在 $[a,b]$ 上可积, 则 $|f|$ 可积, 且 $|\int_a^bf(x)\,\mathrm{d}x|\le\int_a^b|f(x)|\,\mathrm{d}x$.
 
 ## 8.1-2
 
@@ -42,7 +42,7 @@
 
 ## 8.1-3
 
-设 $D\left(x,y\right)=1$ (当 $x,y$ 均为有理数), $D\left(x,y\right)=0$ (其他). 证明 $D$ 在 $R=\left[0,1\right]\times\left[0,1\right]$ 上不可积.
+设 $D(x,y)=1$ (当 $x,y$ 均为有理数), $D(x,y)=0$ (其他). 证明 $D$ 在 $R=[0,1]\times[0,1]$ 上不可积.
 
 ## 8.1-4
 
@@ -50,11 +50,11 @@
 
 ## 8.1-5
 
-设 $f$ 在 $D$ 上可积. 证明 $\left|f\right|$ 在 $D$ 上也可积.
+设 $f$ 在 $D$ 上可积. 证明 $|f|$ 在 $D$ 上也可积.
 
 ## 8.1-8
 
-设 $f$ 在 $D$ 上连续, $g$ 在 $D$ 上连续且 $g>0$. 证明存在 $\left(x_0,y_0\right)\in{}D$ 使 $\iint_Dfg=f\left(x_0,y_0\right)\iint_Dg$.
+设 $f$ 在 $D$ 上连续, $g$ 在 $D$ 上连续且 $g>0$. 证明存在 $(x_0,y_0)\in{}D$ 使 $\iint_Dfg=f(x_0,y_0)\iint_Dg$.
 
 ## 8.1-9
 

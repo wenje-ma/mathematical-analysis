@@ -5,7 +5,7 @@
 求极限:
 
 $$
-\lim_{n\to\infty}\left(\sqrt[n]{1}+\sqrt[n]{2}+\cdots+\sqrt[n]{100}\right).
+\lim_{n\to\infty}(\sqrt[n]{1}+\sqrt[n]{2}+\cdots+\sqrt[n]{100}).
 $$
 
 ## 1.3-2-4
@@ -18,11 +18,11 @@ $$
 
 ## 1.3-2-8
 
-求极限: $\lim_{n\to\infty}\left(1+\frac1n\right)^{-2n}$.
+求极限: $\lim_{n\to\infty}(1+\frac1n)^{-2n}$.
 
 ## 1.3-2-10
 
-求极限: $\lim_{n\to\infty}\sin\left(\pi\sqrt{n^2+1}\right)$.
+求极限: $\lim_{n\to\infty}\sin(\pi\sqrt{n^2+1})$.
 
 ## 1.3-3
 
@@ -42,15 +42,15 @@ $$
 
 ## 1.3-4
 
-设 $\lim_{n\to\infty}a_n=l$, 证明: $\lim_{n\to\infty}\left|a_n\right|=\left|l\right|$.
+设 $\lim_{n\to\infty}a_n=l$, 证明: $\lim_{n\to\infty}|a_n|=|l|$.
 
 ## 1.3-5
 
-令 $x_1>\sqrt2$, $x_{n+1}=\frac12\left(x_n+\frac2{x_n}\right)$, $n=1,2,\cdots$. 证明:
+令 $x_1>\sqrt2$, $x_{n+1}=\frac12(x_n+\frac2{x_n})$, $n=1,2,\cdots$. 证明:
 
 (1) $x_n\ge\sqrt2$;
 
-(2) $\left\{x_n\right\}$ 单调递减;
+(2) $\{x_n\}$ 单调递减;
 
 (3) $\lim_{n\to\infty}x_n$ 存在, 且 $\lim_{n\to\infty}x_n=\sqrt2$.
 
@@ -58,13 +58,13 @@ $$
 
 求下列极限:
 
-(1) $\lim_{n\to\infty}\left(1+\frac1{n+1}\right)^{n-1}$;
+(1) $\lim_{n\to\infty}(1+\frac1{n+1})^{n-1}$;
 
-(2) $\lim_{n\to\infty}\left(1-\frac1{n^2}\right)^{n^2+1}$;
+(2) $\lim_{n\to\infty}(1-\frac1{n^2})^{n^2+1}$;
 
-(3) $\lim_{n\to\infty}\left(1+\frac3{3n+1}\right)^n$;
+(3) $\lim_{n\to\infty}(1+\frac3{3n+1})^n$;
 
-(4) $\lim_{n\to\infty}\left(\frac{n+3}{n+1}\right)^{n+1}$.
+(4) $\lim_{n\to\infty}(\frac{n+3}{n+1})^{n+1}$.
 
 ## 1.4-3-2
 
@@ -83,29 +83,29 @@ $$
 (1)
 
 $$
-\left(n+1\right)a^n<\frac{b^{n+1}-a^{n+1}}{b-a}<\left(n+1\right)b^n;
+(n+1)a^n<\frac{b^{n+1}-a^{n+1}}{b-a}<(n+1)b^n;
 $$
 
-(2) 令 $a=1+\frac1{n+1}$, $b=1+\frac1n$, 由上式推出 $\left(1+\frac1n\right)^n$ 严格递增, $\left(1+\frac1n\right)^{n+1}$ 严格递减.
+(2) 令 $a=1+\frac1{n+1}$, $b=1+\frac1n$, 由上式推出 $(1+\frac1n)^n$ 严格递增, $(1+\frac1n)^{n+1}$ 严格递减.
 
 ## 1.4-5
 
 证明
 
 $$
-\left(1+\frac1n\right)^n<{}e<\left(1+\frac1n\right)^{n+1},\quad{}n=1,2,\cdots.
+(1+\frac1n)^n<{}e<(1+\frac1n)^{n+1},\quad{}n=1,2,\cdots.
 $$
 
 ## 1.4-6
 
-设 $\left\{a_n\right\}$ 为递增序列, 而 $\left\{b_n\right\}$ 为递减序列, 并假定 $\lim_{n\to\infty}\left(a_n-b_n\right)=0$. 证明 $\lim{}a_n$ 与 $\lim{}b_n$ 都存在, 且相等.
+设 $\{a_n\}$ 为递增序列, 而 $\{b_n\}$ 为递减序列, 并假定 $\lim_{n\to\infty}(a_n-b_n)=0$. 证明 $\lim{}a_n$ 与 $\lim{}b_n$ 都存在, 且相等.
 
 ## 1.4-9
 
 证明
 
 $$
-e=\lim_{n\to\infty}\left(1+1+\frac1{2!}+\cdots+\frac1{n!}\right).
+e=\lim_{n\to\infty}(1+1+\frac1{2!}+\cdots+\frac1{n!}).
 $$
 
 ## 1.4-10
@@ -114,4 +114,4 @@ $$
 
 ## 1.4-14
 
-设有两个序列 $\left\{a_n\right\}$ 与 $\left\{b_n\right\}$, 其中 $\left\{a_n\right\}$ 为无穷小量, 而 $\left\{b_n\right\}$ 为有界序列, 即存在正数 $M$ 使得 $\left|b_n\right|\le{}M$ 对一切 $n$ 成立. 证明 $\lim_{n\to\infty}a_nb_n=0$.
+设有两个序列 $\{a_n\}$ 与 $\{b_n\}$, 其中 $\{a_n\}$ 为无穷小量, 而 $\{b_n\}$ 为有界序列, 即存在正数 $M$ 使得 $|b_n|\le{}M$ 对一切 $n$ 成立. 证明 $\lim_{n\to\infty}a_nb_n=0$.

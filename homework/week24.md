@@ -6,7 +6,7 @@
 
 ## 13.1-2
 
-证明 Cauchy-Schwarz 不等式: $\left|\left\lang{}f,g\right\rang\right|\le\left|f\right|\cdot\left|g\right|$.
+证明 Cauchy-Schwarz 不等式: $|\lang{}f,g\rang|\le|f|\cdot|g|$.
 
 ## 13.1-3
 
@@ -18,31 +18,31 @@
 
 ## 13.2-1-1
 
-求 $f\left(x\right)=x^2$ ($-\pi\le{}x\le\pi$) 的 Fourier 级数.
+求 $f(x)=x^2$ ($-\pi\le{}x\le\pi$) 的 Fourier 级数.
 
 ## 13.2-1-3
 
-求 $f\left(x\right)=\sin^4x$ 的 Fourier 级数.
+求 $f(x)=\sin^4x$ 的 Fourier 级数.
 
 ## 13.2-1-5
 
-求 $f\left(x\right)=\begin{cases}0,&-\pi\le{}x<0\\x,&0\le{}x\le\pi\end{cases}$ 的 Fourier 级数.
+求 $f(x)=\begin{cases}0,&-\pi\le{}x<0\\x,&0\le{}x\le\pi\end{cases}$ 的 Fourier 级数.
 
 ## 13.2-7
 
-证明: 若 $f\left(x+\pi\right)=f\left(x\right)$, 则 $a_{2n-1}=b_{2n-1}=0$; 若 $f\left(x+\pi\right)=-f\left(x\right)$, 则 $a_{2n}=b_{2n}=0$.
+证明: 若 $f(x+\pi)=f(x)$, 则 $a_{2n-1}=b_{2n-1}=0$; 若 $f(x+\pi)=-f(x)$, 则 $a_{2n}=b_{2n}=0$.
 
 ## 13.3-1
 
-证明: 当 $0<{}x<\pi$ 时 $1=\frac12+\frac2\pi\sum_{n=0}^\infty\frac{\sin\left(2n+1\right)x}{2n+1}$, 并推出 $\frac\pi4=\sum_{n=0}^\infty\frac{\left(-1\right)^n}{2n+1}$.
+证明: 当 $0<{}x<\pi$ 时 $1=\frac12+\frac2\pi\sum_{n=0}^\infty\frac{\sin(2n+1)x}{2n+1}$, 并推出 $\frac\pi4=\sum_{n=0}^\infty\frac{(-1)^n}{2n+1}$.
 
 ## 13.3-3
 
-求 $f\left(x\right)=\left(\pi-\left|x\right|\right)^2$ 的 Fourier 级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
+求 $f(x)=(\pi-|x|)^2$ 的 Fourier 级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
 
 ## 13.3-4
 
-利用 $f\left(x\right)=x^2$ ($\left|x\right|\le\pi$) 的 Fourier 级数求 $\sum\frac{\left(-1\right)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
+利用 $f(x)=x^2$ ($|x|\le\pi$) 的 Fourier 级数求 $\sum\frac{(-1)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
 
 ## 13.4-1
 
@@ -54,8 +54,8 @@
 
 ## 13.4-5
 
-利用 $f\left(x\right)=x^2$ 的 Parseval 等式求 $\sum\frac1{n^4}$.
+利用 $f(x)=x^2$ 的 Parseval 等式求 $\sum\frac1{n^4}$.
 
 ## 13.4-7
 
-利用 $f\left(x\right)=\left|x\right|$ 的 Parseval 等式求 $\sum\frac1{\left(2n-1\right)^4}$.
+利用 $f(x)=|x|$ 的 Parseval 等式求 $\sum\frac1{(2n-1)^4}$.

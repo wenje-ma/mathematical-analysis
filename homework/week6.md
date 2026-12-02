@@ -2,35 +2,35 @@
 
 ## 2.3-3-1
 
-计算下列函数在指定点 $x_0$ 的微分: $f\left(x\right)=x^2\arcsin{}x$, $x_0=0$.
+计算下列函数在指定点 $x_0$ 的微分: $f(x)=x^2\arcsin{}x$, $x_0=0$.
 
 ## 2.3-3-4
 
-计算下列函数在指定点 $x_0$ 的微分: $f\left(x\right)=x\ln\left(1+x\right)$, $x_0=0$.
+计算下列函数在指定点 $x_0$ 的微分: $f(x)=x\ln(1+x)$, $x_0=0$.
 
 ## 2.3-4-2
 
-求函数的微分: $f\left(x\right)=\ln\left(x+\sqrt{x^2+1}\right)$.
+求函数的微分: $f(x)=\ln(x+\sqrt{x^2+1})$.
 
 ## 2.3-4-4
 
-求函数的微分: $f\left(x\right)=\sqrt{1+x^2}+\sqrt{x}\sin{}x$.
+求函数的微分: $f(x)=\sqrt{1+x^2}+\sqrt{x}\sin{}x$.
 
 ## 2.3-5-1
 
-填空: $\mathrm{d}\left(\right)=x^n\mathrm{d}x$.
+填空: $\mathrm{d}()=x^n\mathrm{d}x$.
 
 ## 2.3-5-3
 
-填空: $\mathrm{d}\left(\right)=\left(e^x+\sin2x\right)\mathrm{d}x$.
+填空: $\mathrm{d}()=(e^x+\sin2x)\mathrm{d}x$.
 
 ## 2.3-5-5
 
-填空: $\mathrm{d}\left(\right)=\frac{\sin{}x}{\cos{}x}\mathrm{d}x$.
+填空: $\mathrm{d}()=\frac{\sin{}x}{\cos{}x}\mathrm{d}x$.
 
 ## 2.3-6
 
-计算 $\tan\left(\frac\pi4+0.01\right)$ 的近似值.
+计算 $\tan(\frac\pi4+0.01)$ 的近似值.
 
 ## 2.4-1
 
@@ -38,7 +38,7 @@
 
 (1) $y=x^2e^x$;
 
-(4) $y=x\ln\left(1+x\right)$.
+(4) $y=x\ln(1+x)$.
 
 ## 2.4-4
 
@@ -54,25 +54,25 @@ $$
 
 设 $y=\frac{ax+b}{cx+d}$, 其中 $ad-bc=1$. 证明:
 
-(1) $y'=\frac1{\left(cx+d\right)^2}$;
+(1) $y'=\frac1{(cx+d)^2}$;
 
-(2) $y^{\left(n\right)}=\left(-1\right)^{n+1}\cdot\frac{n!\,c^{n-1}}{\left(cx+d\right)^{n+1}}$.
+(2) $y^{(n)}=(-1)^{n+1}\cdot\frac{n!\,c^{n-1}}{(cx+d)^{n+1}}$.
 
 ## 2.4-7
 
-设 $f_{ij}\left(x\right)$ ($i,j=1,2$) 在 $\left(a,b\right)$ 中无穷次可导. 令
+设 $f_{ij}(x)$ ($i,j=1,2$) 在 $(a,b)$ 中无穷次可导. 令
 
 $$
-W\left(x\right)=\begin{vmatrix}f_{11}\left(x\right)&f_{12}\left(x\right)\\f_{21}\left(x\right)&f_{22}\left(x\right)\end{vmatrix}.
+W(x)=\begin{vmatrix}f_{11}(x)&f_{12}(x)\\f_{21}(x)&f_{22}(x)\end{vmatrix}.
 $$
 
 证明
 
 $$
-W'\left(x\right)=\begin{vmatrix}f'_{11}&f'_{12}\\f_{21}&f_{22}\end{vmatrix}+\begin{vmatrix}f_{11}&f_{12}\\f'_{21}&f'_{22}\end{vmatrix},
+W'(x)=\begin{vmatrix}f'_{11}&f'_{12}\\f_{21}&f_{22}\end{vmatrix}+\begin{vmatrix}f_{11}&f_{12}\\f'_{21}&f'_{22}\end{vmatrix},
 $$
 
-并给出 $W^{\left(n\right)}\left(x\right)$ 的公式.
+并给出 $W^{(n)}(x)$ 的公式.
 
 ## 2.5-1-2
 
@@ -88,10 +88,10 @@ $$
 
 ## 2.5-4
 
-设 $x=\varphi\left(t\right)$, $y=\psi\left(t\right)$ 在 $t_0$ 点可导, 且 $\varphi'\left(t_0\right)\ne0$. 令 $\Delta{}t\ne0$,
+设 $x=\varphi(t)$, $y=\psi(t)$ 在 $t_0$ 点可导, 且 $\varphi'(t_0)\ne0$. 令 $\Delta{}t\ne0$,
 
 $$
-\Delta{}x=\varphi\left(t_0+\Delta{}t\right)-\varphi\left(t_0\right),\quad\Delta{}y=\psi\left(t_0+\Delta{}t\right)-\psi\left(t_0\right).
+\Delta{}x=\varphi(t_0+\Delta{}t)-\varphi(t_0),\quad\Delta{}y=\psi(t_0+\Delta{}t)-\psi(t_0).
 $$
 
-试证明 $\lim_{\Delta{}t\to0}\frac{\Delta{}y}{\Delta{}x}=\frac{\psi'\left(t_0\right)}{\varphi'\left(t_0\right)}$.
+试证明 $\lim_{\Delta{}t\to0}\frac{\Delta{}y}{\Delta{}x}=\frac{\psi'(t_0)}{\varphi'(t_0)}$.

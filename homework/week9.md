@@ -18,19 +18,19 @@
 
 ## 3.5-3
 
-设 $f\left(x\right)$ 与 $g\left(x\right)$ 均为 $\left(a,b\right)$ 中的凸函数. 令 $F\left(x\right)=\max\left\{f\left(x\right),g\left(x\right)\right\}$, 则 $F\left(x\right)$ 也是凸函数.
+设 $f(x)$ 与 $g(x)$ 均为 $(a,b)$ 中的凸函数. 令 $F(x)=\max\{f(x),g(x)\}$, 则 $F(x)$ 也是凸函数.
 
 ## 3.5-5
 
-设 $f\left(u\right)$ 在 $\left(-\infty,+\infty\right)$ 中是凸函数且递增. 又设 $g\left(x\right)$ 在 $\left(a,b\right)$ 区间上为凸函数, 证明复合函数 $f\left(g\left(x\right)\right)$ 是凸函数.
+设 $f(u)$ 在 $(-\infty,+\infty)$ 中是凸函数且递增. 又设 $g(x)$ 在 $(a,b)$ 区间上为凸函数, 证明复合函数 $f(g(x))$ 是凸函数.
 
 ## 3.5-6
 
-设 $f\left(x\right)$ 在 $\left(-\infty,+\infty\right)$ 中是可微的凸函数, 且有界. 证明 $f\left(x\right)$ 为常数.
+设 $f(x)$ 在 $(-\infty,+\infty)$ 中是可微的凸函数, 且有界. 证明 $f(x)$ 为常数.
 
 ## 3.5-7-1
 
-作函数 $y=\frac{\left(x+1\right)^3}{\left(x-1\right)^2}$ 的图形.
+作函数 $y=\frac{(x+1)^3}{(x-1)^2}$ 的图形.
 
 ## 3.5-7-2
 
@@ -42,7 +42,7 @@
 
 ## 4.1-1-1
 
-求不定积分 $\int\left(x^3+4\right)\,\mathrm{d}x$.
+求不定积分 $\int(x^3+4)\,\mathrm{d}x$.
 
 ## 4.1-1-4
 
@@ -50,7 +50,7 @@
 
 ## 4.1-1-6
 
-求不定积分 $\int\left(3^x-4^{-x}\right)^2\,\mathrm{d}x$.
+求不定积分 $\int(3^x-4^{-x})^2\,\mathrm{d}x$.
 
 ## 4.1-1-8
 
@@ -58,7 +58,7 @@
 
 ## 4.1-1-10
 
-求不定积分 $\int\left(a\,\mathrm{sh}\,x+b\,\mathrm{ch}\,x\right)\,\mathrm{d}x$.
+求不定积分 $\int(a\,\mathrm{sh}\,x+b\,\mathrm{ch}\,x)\,\mathrm{d}x$.
 
 ## 4.1-1-11
 

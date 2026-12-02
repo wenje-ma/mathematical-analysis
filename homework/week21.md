@@ -2,11 +2,11 @@
 
 ## 11.4-2
 
-证明 $\sum_{n=0}^\infty\frac{x^n}{\left(n+1\right)!}=\frac1x\left(e^x-1\right)$, 并推出 $\sum_{n=1}^\infty\frac{n}{\left(n+1\right)!}=1$.
+证明 $\sum_{n=0}^\infty\frac{x^n}{(n+1)!}=\frac1x(e^x-1)$, 并推出 $\sum_{n=1}^\infty\frac{n}{(n+1)!}=1$.
 
 ## 11.4-3
 
-证明 $\sum_{n=1}^\infty\frac{n}{\left(n+2\right)!}=3-e$.
+证明 $\sum_{n=1}^\infty\frac{n}{(n+2)!}=3-e$.
 
 ## 12.1-1-1
 
@@ -38,15 +38,15 @@
 
 ## 12.1-3
 
-证明 $I_1\left(x\right)=\int_0^{+\infty}e^{-xt}\sin{}t\mathrm{d}t$ 与 $I_2\left(x\right)=\int_0^{+\infty}e^{-xt}\cos{}t\mathrm{d}t$ 绝对收敛并求值.
+证明 $I_1(x)=\int_0^{+\infty}e^{-xt}\sin{}t\mathrm{d}t$ 与 $I_2(x)=\int_0^{+\infty}e^{-xt}\cos{}t\mathrm{d}t$ 绝对收敛并求值.
 
 ## 12.1-4
 
-证明 $\int_{-\infty}^{+\infty}f\left(-x\right)\mathrm{d}x=\int_{-\infty}^{+\infty}f\left(x\right)\mathrm{d}x$ 及 $\int_{-\infty}^{+\infty}f\left(x+a\right)\mathrm{d}x=\int_{-\infty}^{+\infty}f\left(x\right)\mathrm{d}x$.
+证明 $\int_{-\infty}^{+\infty}f(-x)\mathrm{d}x=\int_{-\infty}^{+\infty}f(x)\mathrm{d}x$ 及 $\int_{-\infty}^{+\infty}f(x+a)\mathrm{d}x=\int_{-\infty}^{+\infty}f(x)\mathrm{d}x$.
 
 ## 12.1-5
 
-设 $a_n=\int_n^{n+1}f\left(x\right)\mathrm{d}x$. 证明 $\int_1^{+\infty}f\left(x\right)\mathrm{d}x$ 收敛当且仅当 $\sum{}a_n$ 收敛.
+设 $a_n=\int_n^{n+1}f(x)\mathrm{d}x$. 证明 $\int_1^{+\infty}f(x)\mathrm{d}x$ 收敛当且仅当 $\sum{}a_n$ 收敛.
 
 ## 12.2-1-1
 

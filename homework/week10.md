@@ -14,7 +14,7 @@
 
 ## 4.2-1-4
 
-求不定积分 $\int\frac{\mathrm{d}x}{\left(x-1\right)^5}$.
+求不定积分 $\int\frac{\mathrm{d}x}{(x-1)^5}$.
 
 ## 4.2-1-6
 

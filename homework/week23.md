@@ -2,7 +2,7 @@
 
 ## 12.4-1-5
 
-讨论 $\int_0^{+\infty}e^{-x^2y^2}\cos{}x\,\mathrm{d}x$ 在 $y\in\left[y_0,+\infty\right)$ 上的一致收敛性.
+讨论 $\int_0^{+\infty}e^{-x^2y^2}\cos{}x\,\mathrm{d}x$ 在 $y\in[y_0,+\infty)$ 上的一致收敛性.
 
 ## 12.4-2-1
 
@@ -10,15 +10,15 @@
 
 ## 12.4-2-2
 
-求 $\int_0^{+\infty}\frac{\sin\left(\alpha{}x\right)\cos\left(\beta{}x\right)}x\mathrm{d}x$.
+求 $\int_0^{+\infty}\frac{\sin(\alpha{}x)\cos(\beta{}x)}x\mathrm{d}x$.
 
 ## 12.4-2-4
 
-求 $\int_0^{+\infty}\frac{1-\cos\left(\alpha{}x\right)}xe^{-x}\mathrm{d}x$.
+求 $\int_0^{+\infty}\frac{1-\cos(\alpha{}x)}xe^{-x}\mathrm{d}x$.
 
 ## 12.4-5
 
-证明 Dini 定理: 若 $u_n\left(x\right)\ge0$ 连续, $\sum{}u_n\left(x\right)$ 点态收敛于连续函数 $S\left(x\right)$, 则一致收敛.
+证明 Dini 定理: 若 $u_n(x)\ge0$ 连续, $\sum{}u_n(x)$ 点态收敛于连续函数 $S(x)$, 则一致收敛.
 
 ## 12.5-1-1
 
@@ -34,7 +34,7 @@
 
 ## 12.6-1-1
 
-计算 $\int_0^{+\infty}\frac{4\sqrt{x}}{\left(1+x\right)^2}\mathrm{d}x$.
+计算 $\int_0^{+\infty}\frac{4\sqrt{x}}{(1+x)^2}\mathrm{d}x$.
 
 ## 12.6-1-2
 
@@ -58,4 +58,4 @@
 
 ## 12.6-2
 
-证明 $\Gamma\left(\alpha\right)$ 在 $\left(0,+\infty\right)$ 上不一致收敛.
+证明 $\Gamma(\alpha)$ 在 $(0,+\infty)$ 上不一致收敛.

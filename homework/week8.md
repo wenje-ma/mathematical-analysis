@@ -2,7 +2,7 @@
 
 ## 3.3-2
 
-设 $y=f\left(x\right)$ 在 $\left[a,b\right]$ 上连续. 假定 $y=f\left(x\right)$ 在 $\left(a,b\right)$ 内有唯一极值点. 证明: (1) 函数在该极值点附近一定是严格极大或严格极小; (2) 若该极值点为极大值点, 则一定是最大值点; 若为极小值点, 则一定是最小值点.
+设 $y=f(x)$ 在 $[a,b]$ 上连续. 假定 $y=f(x)$ 在 $(a,b)$ 内有唯一极值点. 证明: (1) 函数在该极值点附近一定是严格极大或严格极小; (2) 若该极值点为极大值点, 则一定是最大值点; 若为极小值点, 则一定是最小值点.
 
 ## 3.3-3
 
@@ -26,7 +26,7 @@
 
 ## 3.3-8
 
-设 $f\left(x\right)=\sin^px+\cos^px$, 求它在 $\left[0,\frac\pi2\right]$ 上的最大值与最小值.
+设 $f(x)=\sin^px+\cos^px$, 求它在 $[0,\frac\pi2]$ 上的最大值与最小值.
 
 ## 3.4-1-2
 
@@ -42,24 +42,24 @@
 
 ## 3.4-4
 
-将 $y=\sin\left(x+\alpha\right)$ 在 $\alpha=0$ 点展开成带 Lagrange 余项的 Taylor 公式, 并估计余项大小.
+将 $y=\sin(x+\alpha)$ 在 $\alpha=0$ 点展开成带 Lagrange 余项的 Taylor 公式, 并估计余项大小.
 
 ## 3.4-5
 
-将 $y=x+\frac{x^3}3$ 在 $x=\pm1$ 点展成 Taylor 公式. 说明: 任何多项式 $P_n\left(x\right)$ 在任何一点 $a$ 的 $n$ 次 Taylor 展开式之余项为 $0$.
+将 $y=x+\frac{x^3}3$ 在 $x=\pm1$ 点展成 Taylor 公式. 说明: 任何多项式 $P_n(x)$ 在任何一点 $a$ 的 $n$ 次 Taylor 展开式之余项为 $0$.
 
 ## 3.4-7
 
-设 $y=f\left(x\right)$ 在 $a$ 点有 $n+1$ 阶导数. 证明: $f$ 在 $a$ 的 $n+1$ 阶 Taylor 多项式的导数等于 $f'$ 在 $a$ 点的 $n$ 阶 Taylor 多项式.
+设 $y=f(x)$ 在 $a$ 点有 $n+1$ 阶导数. 证明: $f$ 在 $a$ 的 $n+1$ 阶 Taylor 多项式的导数等于 $f'$ 在 $a$ 点的 $n$ 阶 Taylor 多项式.
 
 ## 3.4-10
 
-证明: 当 $x\to0$ 时, $\arctan{}x=x-\frac{x^3}3+\frac{x^5}5-\cdots+\left(-1\right)^m\frac{x^{2m+1}}{2m+1}+o\left(x^{2m+1}\right)$.
+证明: 当 $x\to0$ 时, $\arctan{}x=x-\frac{x^3}3+\frac{x^5}5-\cdots+(-1)^m\frac{x^{2m+1}}{2m+1}+o(x^{2m+1})$.
 
 ## 3.4-11
 
-设 $f\left(x\right)=x^{1/5}$, $x=32$, $\Delta{}x=0.16$. 已知 $f\left(32\right)+f'\left(32\right)\Delta{}x=2.002$. 证明: $2.002$ 作为 $32.16^{1/5}$ 的近似值, 其误差的绝对值小于 $10^{-6}$.
+设 $f(x)=x^{1/5}$, $x=32$, $\Delta{}x=0.16$. 已知 $f(32)+f'(32)\Delta{}x=2.002$. 证明: $2.002$ 作为 $32.16^{1/5}$ 的近似值, 其误差的绝对值小于 $10^{-6}$.
 
 ## 3.4-12
 
-设 $y=f\left(x\right)$ 在 $x_0$ 点有 $n$ 阶导数, $n>1$, 且 $f'\left(x_0\right)=\cdots=f^{\left(n-1\right)}\left(x_0\right)=0$, $f^{\left(n\right)}\left(x_0\right)\ne0$. 当 $n$ 为奇数时, $x_0$ 一定不是极值点; 当 $n$ 是偶数时, 若 $f^{\left(n\right)}\left(x_0\right)>0$, 则 $x_0$ 为极小值点; 若 $f^{\left(n\right)}\left(x_0\right)<0$, 则 $x_0$ 为极大值点.
+设 $y=f(x)$ 在 $x_0$ 点有 $n$ 阶导数, $n>1$, 且 $f'(x_0)=\cdots=f^{(n-1)}(x_0)=0$, $f^{(n)}(x_0)\ne0$. 当 $n$ 为奇数时, $x_0$ 一定不是极值点; 当 $n$ 是偶数时, 若 $f^{(n)}(x_0)>0$, 则 $x_0$ 为极小值点; 若 $f^{(n)}(x_0)<0$, 则 $x_0$ 为极大值点.
