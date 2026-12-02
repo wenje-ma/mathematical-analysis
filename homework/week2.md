@@ -42,7 +42,7 @@ $$
 
 ## 1.3-4
 
-设 $\lim_{n\to\infty}a_n=l$, 证明: $\lim_{n\to\infty}\left|a_n\right|=\left|l\right|$.
+设 $\lim_{n\to\infty}a_n=l$, 证明: $\lim_{n\to\infty}\lvert{}a_n\rvert=\lvert{}l\rvert$.
 
 ## 1.3-5
 
@@ -114,4 +114,4 @@ $$
 
 ## 1.4-14
 
-设有两个序列 $\{a_n\}$ 与 $\{b_n\}$, 其中 $\{a_n\}$ 为无穷小量, 而 $\{b_n\}$ 为有界序列, 即存在正数 $M$ 使得 $\left|b_n\right|\le{}M$ 对一切 $n$ 成立. 证明 $\lim_{n\to\infty}a_nb_n=0$.
+设有两个序列 $\{a_n\}$ 与 $\{b_n\}$, 其中 $\{a_n\}$ 为无穷小量, 而 $\{b_n\}$ 为有界序列, 即存在正数 $M$ 使得 $\lvert{}b_n\rvert\le{}M$ 对一切 $n$ 成立. 证明 $\lim_{n\to\infty}a_nb_n=0$.

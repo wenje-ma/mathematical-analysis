@@ -30,7 +30,7 @@
 
 ## 10.1-1
 
-证明等比级数 $a_0+a_0q+\cdots$ 当 $\left|q\right|<1$ 时收敛且和为 $\frac{a_0}{1-q}$, 当 $\left|q\right|\ge1$ 时发散.
+证明等比级数 $a_0+a_0q+\cdots$ 当 $\lvert{}q\rvert<1$ 时收敛且和为 $\frac{a_0}{1-q}$, 当 $\lvert{}q\rvert\ge1$ 时发散.
 
 ## 10.1-2-1
 

@@ -66,7 +66,7 @@
 
 ## 5.1-5
 
-证明: $\omega_f(I)=\sup\{\left|f(x_1)-f(x_2)\right|:x_1,x_2\in{}I\}$.
+证明: $\omega_f(I)=\sup\{\lvert{}f(x_1)-f(x_2)\rvert:x_1,x_2\in{}I\}$.
 
 ## 5.1-6
 

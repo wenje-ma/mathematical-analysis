@@ -46,16 +46,16 @@
 
 ## 12.3-4-1
 
-计算 $I(r)=\int_0^\pi\ln(1-2r\cos{}x+r^2)\mathrm{d}x$ ($\left|r\right|<1$).
+计算 $I(r)=\int_0^\pi\ln(1-2r\cos{}x+r^2)\mathrm{d}x$ ($\lvert{}r\rvert<1$).
 
 ## 12.3-6
 
-设 $I(\alpha)=\int_0^{2\pi}\ln(1-\alpha\cos\theta)\mathrm{d}\theta$ ($\left|\alpha\right|<1$). 证明 $I'(\alpha)=\frac{2\pi(\sqrt{1-\alpha^2}-1)}{\alpha\sqrt{1-\alpha^2}}$ 并推出 $I(\alpha)=2\pi\ln\frac{1+\sqrt{1-\alpha^2}}2$.
+设 $I(\alpha)=\int_0^{2\pi}\ln(1-\alpha\cos\theta)\mathrm{d}\theta$ ($\lvert\alpha\rvert<1$). 证明 $I'(\alpha)=\frac{2\pi(\sqrt{1-\alpha^2}-1)}{\alpha\sqrt{1-\alpha^2}}$ 并推出 $I(\alpha)=2\pi\ln\frac{1+\sqrt{1-\alpha^2}}2$.
 
 ## 12.4-1-1
 
-讨论 $\int_0^{+\infty}e^{-\alpha{}x^2}\mathrm{d}x$ 在 $\alpha\in[\alpha_0,+\infty)$ 上的一致收敛性.
+讨论 $\int_0^{+\infty}e^{-\alpha{}x^2}\mathrm{d}x$ 在 $\alpha\in\left[\alpha_0,+\infty\right)$ 上的一致收敛性.
 
 ## 12.4-1-3
 
-讨论 $\int_1^{+\infty}e^{-xy}\frac{\cos{}x}{x}\mathrm{d}x$ 在 $y\in[0,+\infty)$ 上的一致收敛性.
+讨论 $\int_1^{+\infty}e^{-xy}\frac{\cos{}x}{x}\mathrm{d}x$ 在 $y\in\left[0,+\infty\right)$ 上的一致收敛性.

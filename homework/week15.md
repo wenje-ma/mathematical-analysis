@@ -34,7 +34,7 @@
 
 ## 9.1-4
 
-求 $\oint_Lxy\,\mathrm{d}s$, 其中 $L$ 为正方形 $\left|x\right|+\left|y\right|=a$.
+求 $\oint_Lxy\,\mathrm{d}s$, 其中 $L$ 为正方形 $\lvert{}x\rvert+\lvert{}y\rvert=a$.
 
 ## 9.1-7
 
@@ -50,7 +50,7 @@
 
 ## 9.2-2
 
-求 $\int_L(x^2+y^2)\,\mathrm{d}x+(x^2-y)\,\mathrm{d}y$, 其中 $L$ 为 $y=\left|x\right|$ 上从 $(-1,1)$ 到 $(2,2)$ 的弧.
+求 $\int_L(x^2+y^2)\,\mathrm{d}x+(x^2-y)\,\mathrm{d}y$, 其中 $L$ 为 $y=\lvert{}x\rvert$ 上从 $(-1,1)$ 到 $(2,2)$ 的弧.
 
 ## 9.2-3
 

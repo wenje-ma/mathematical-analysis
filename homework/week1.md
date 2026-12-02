@@ -19,7 +19,7 @@ $$
 设
 
 $$
-E_1=\{x:\left|x-a\right|>r_1\},\quad{}E_2=\{x:\left|x-b\right|<{}r_2\}.
+E_1=\{x:\lvert{}x-a\rvert>r_1\},\quad{}E_2=\{x:\lvert{}x-b\rvert<{}r_2\}.
 $$
 
 问 $a,b,r_1,r_2$ 满足怎样的条件使 $E_1\cap{}E_2\ne\emptyset$?
@@ -28,13 +28,13 @@ $$
 
 解下列不等式:
 
-(1) $\left|x^2-1\right|<8$;
+(1) $\lvert{}x^2-1\rvert<8$;
 
-(2) $\left|x-1\right|<\left|x\right|$;
+(2) $\lvert{}x-1\rvert<\lvert{}x\rvert$;
 
-(3) $\left|x-1\right|<\left|x+1\right|$;
+(3) $\lvert{}x-1\rvert<\lvert{}x+1\rvert$;
 
-(4) $\left|x+2\right|<1$.
+(4) $\lvert{}x+2\rvert<1$.
 
 ## 1.1-9
 
@@ -43,13 +43,13 @@ $$
 (1)
 
 $$
-\left|a+2b+c\right|\le\left|a+b\right|+\left|b+c\right|;
+\lvert{}a+2b+c\rvert\le\lvert{}a+b\rvert+\lvert{}b+c\rvert;
 $$
 
 (2)
 
 $$
-\left|a-b\right|\ge\left|\left|a-c\right|-\left|b-c\right|\right|.
+\lvert{}a-b\rvert\ge\lvert\lvert{}a-c\rvert-\lvert{}b-c\rvert\rvert.
 $$
 
 ## 1.1-11
@@ -113,10 +113,10 @@ $$
 设 $f:[a,b]\to[a,b]$ 是满足下列条件的一个函数:
 
 $$
-\left|f(x_1)-f(x_2)\right|\le{}k\left|x_1-x_2\right|,\quad\forall{}x_1,x_2\in[a,b],
+\lvert{}f(x_1)-f(x_2)\rvert\le{}k\lvert{}x_1-x_2\rvert,\quad\forall{}x_1,x_2\in[a,b],
 $$
 
-其中 $k<1$ 为常数. 又设存在一点 $c\in(a,b)$ 使 $f(c)=c$. 证明: $\left|f_n(x)-c\right|\le{}k^n(b-a)$, 其中 $f_n$ 为 $f$ 的 $n$ 重复合函数.
+其中 $k<1$ 为常数. 又设存在一点 $c\in(a,b)$ 使 $f(c)=c$. 证明: $\lvert{}f_n(x)-c\rvert\le{}k^n(b-a)$, 其中 $f_n$ 为 $f$ 的 $n$ 重复合函数.
 
 ## 1.2-10
 

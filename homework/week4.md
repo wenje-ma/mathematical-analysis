@@ -48,7 +48,7 @@ $$
 
 ## 1.7-2-2
 
-试用 $\varepsilon$-$\delta$ 语言证明: 若 $y=f(x)$ 在 $a$ 点连续, 则 $y=\left|f(x)\right|$ 在 $a$ 点连续.
+试用 $\varepsilon$-$\delta$ 语言证明: 若 $y=f(x)$ 在 $a$ 点连续, 则 $y=\lvert{}f(x)\rvert$ 在 $a$ 点连续.
 
 ## 1.7-3
 
@@ -96,11 +96,11 @@ $$
 
 ## 1.8-3
 
-设 $y=f(x)$ 在 $[a,+\infty)$ 中连续, 并且 $\lim_{x\to+\infty}f(x)=l$, 且 $l>f(a)$. 证明: 对于任一数 $\eta$ 满足 $f(a)<\eta<{}l$, 一定存在一个点 $\xi\in(a,+\infty)$, 使得 $f(\xi)=\eta$.
+设 $y=f(x)$ 在 $\left[a,+\infty\right)$ 中连续, 并且 $\lim_{x\to+\infty}f(x)=l$, 且 $l>f(a)$. 证明: 对于任一数 $\eta$ 满足 $f(a)<\eta<{}l$, 一定存在一个点 $\xi\in(a,+\infty)$, 使得 $f(\xi)=\eta$.
 
 ## 1.8-4
 
-设 $y=f(x)$ 在 $[a,+\infty)$ 上连续, 且 $\lim_{x\to+\infty}f(x)$ 存在. 证明: $f$ 在 $[a,+\infty)$ 上为有界函数.
+设 $y=f(x)$ 在 $\left[a,+\infty\right)$ 上连续, 且 $\lim_{x\to+\infty}f(x)$ 存在. 证明: $f$ 在 $\left[a,+\infty\right)$ 上为有界函数.
 
 ## 1.8-5
 

@@ -14,7 +14,7 @@
 
 ## 5.2-1
 
-利用序列 Cauchy 收敛原理证明: 若 $\{a_n\}$ 收敛, 则 $\{\left|a_n\right|\}$ 收敛.
+利用序列 Cauchy 收敛原理证明: 若 $\{a_n\}$ 收敛, 则 $\{\lvert{}a_n\rvert\}$ 收敛.
 
 ## 5.2-2
 
@@ -78,7 +78,7 @@
 
 ## 5.3-8
 
-设 $f$ 在 $(a,b)$ 中满足 $\left|f(x_1)-f(x_2)\right|\le{}H\left|x_1-x_2\right|^\alpha$ ($0<\alpha\le1$). 证明:
+设 $f$ 在 $(a,b)$ 中满足 $\lvert{}f(x_1)-f(x_2)\rvert\le{}H\lvert{}x_1-x_2\rvert^\alpha$ ($0<\alpha\le1$). 证明:
 
 (1) Hölder 连续的函数必一致连续;
 

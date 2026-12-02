@@ -2,7 +2,7 @@
 
 ## 12.4-1-5
 
-讨论 $\int_0^{+\infty}e^{-x^2y^2}\cos{}x\,\mathrm{d}x$ 在 $y\in[y_0,+\infty)$ 上的一致收敛性.
+讨论 $\int_0^{+\infty}e^{-x^2y^2}\cos{}x\,\mathrm{d}x$ 在 $y\in\left[y_0,+\infty\right)$ 上的一致收敛性.
 
 ## 12.4-2-1
 
