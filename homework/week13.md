@@ -2,7 +2,7 @@
 
 ## 6.1-3
 
-设 $x=\varphi(y)$ 在 $[c,d]$ 上连续且 $\varphi(y)>0$. 试用定积分表示所围面积; 又设 $c\ge0$, $\varphi$ 严格递增, 求 $\int_c^d\varphi(y)\,\mathrm{d}y+\int_a^b\psi(x)\,\mathrm{d}x$.
+设 $x=\varphi(y)$ 在 $[c,d]$ 上连续且 $\varphi(y)>0$. 试用定积分表示所围面积; 又设 $c\ge0$, $\varphi$ 严格递增, 求 $\int_c^d\varphi(y)\,\rm{d}y+\int_a^b\psi(x)\,\rm{d}x$.
 
 ## 6.1-5
 
@@ -12,13 +12,13 @@
 
 证明下列不等式:
 
-(1) $\frac\pi2\le\int_0^{\pi/2}(1+\sin{}x)\,\mathrm{d}x\le\pi$;
+(1) $\fr\pi2\le\int_0^{\pi/2}(1+\sin{}x)\,\rm{d}x\le\pi$;
 
-(2) $\sqrt2\le\int_0^1\sqrt{2+x-x^2}\,\mathrm{d}x\le\frac32$.
+(2) $\sqrt2\le\int_0^1\sqrt{2+x-x^2}\,\rm{d}x\le\fr32$.
 
 ## 6.1-8
 
-设 $F$ 在 $[a,b]$ 上连续, 在 $(a,b)$ 内可导, $F'(x)=f(x)$, 且 $f$ 可积. 证明 $\int_a^bf(x)\,\mathrm{d}x=F(b)-F(a)$.
+设 $F$ 在 $[a,b]$ 上连续, 在 $(a,b)$ 内可导, $F'(x)=f(x)$, 且 $f$ 可积. 证明 $\int_a^bf(x)\,\rm{d}x=F(b)-F(a)$.
 
 ## 6.2-1
 
@@ -30,11 +30,11 @@
 
 ## 6.2-4
 
-设 $f$ 在 $[a,b]$ 上连续且 $f(x)\ge0$. 证明: 当且仅当 $f\equiv0$ 时, $\int_a^bf(x)\,\mathrm{d}x=0$.
+设 $f$ 在 $[a,b]$ 上连续且 $f(x)\ge0$. 证明: 当且仅当 $f\equiv0$ 时, $\int_a^bf(x)\,\rm{d}x=0$.
 
 ## 6.2-6
 
-证明: 若 $f$ 在 $[a,b]$ 上可积, 则 $\lvert{}f\rvert$ 可积, 且 $\lvert\int_a^bf(x)\,\mathrm{d}x\rvert\le\int_a^b\lvert{}f(x)\rvert\,\mathrm{d}x$.
+证明: 若 $f$ 在 $[a,b]$ 上可积, 则 $\lv{}f\rv$ 可积, 且 $\lv\int_a^bf(x)\,\rm{d}x\rv\le\int_a^b\lv{}f(x)\rv\,\rm{d}x$.
 
 ## 8.1-2
 
@@ -50,7 +50,7 @@
 
 ## 8.1-5
 
-设 $f$ 在 $D$ 上可积. 证明 $\lvert{}f\rvert$ 在 $D$ 上也可积.
+设 $f$ 在 $D$ 上可积. 证明 $\lv{}f\rv$ 在 $D$ 上也可积.
 
 ## 8.1-8
 
@@ -64,10 +64,10 @@
 
 改变下列累次积分的积分次序:
 
-(1) $\int_0^1\mathrm{d}y\int_y^{\sqrt{y}}f\,\mathrm{d}x$;
+(1) $\int_0^1\rm{d}y\int_y^{\sqrt{y}}f\,\rm{d}x$;
 
-(2) $\int_1^2\mathrm{d}x\int_x^{2x}f\,\mathrm{d}y$;
+(2) $\int_1^2\rm{d}x\int_x^{2x}f\,\rm{d}y$;
 
-(3) $\int_0^5\mathrm{d}x\int_x^{10-x}f\,\mathrm{d}y$;
+(3) $\int_0^5\rm{d}x\int_x^{10-x}f\,\rm{d}y$;
 
-(4) $\int_0^1\mathrm{d}x\int_{e^x}^ef\,\mathrm{d}y$.
+(4) $\int_0^1\rm{d}x\int_{e^x}^ef\,\rm{d}y$.

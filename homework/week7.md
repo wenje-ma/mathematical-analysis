@@ -14,7 +14,7 @@
 
 (1) $f(x)=xe^x$;
 
-(2) $f(x)=\frac{x^2-1}{x}$;
+(2) $f(x)=\fr{x^2-1}{x}$;
 
 (3) $f(x)=\sqrt{x-2}$;
 
@@ -30,11 +30,11 @@
 
 (1) $\ln(1+x)<{}x$ ($x>0$);
 
-(2) $\cos{}x>1-\frac{x^2}{2}$ ($x\ne0$);
+(2) $\cos{}x>1-\fr{x^2}{2}$ ($x\ne0$);
 
 (3) $\sin{}x<{}x$ ($x>0$);
 
-(4) $\tan{}x>x$ ($0<{}x<\frac\pi2$).
+(4) $\tan{}x>x$ ($0<{}x<\fr\pi2$).
 
 ## 3.1-8
 
@@ -57,46 +57,46 @@
 设
 
 $$
-f(x)=\arctan\frac{1+x}{1-x}-\arctan{}x,
+f(x)=\arctan\fr{1+x}{1-x}-\arctan{}x,
 $$
 
-又设 $(a,b)$ 是不包含 $x=1$ 的任意一个区间. 证明 $f(x)=C$ 对一切 $x\in(a,b)$ 成立, $C$ 为常数. 令 $(a,b)=(-\infty,1)$, 试证这时 $C=\frac\pi4$. 又问: 当 $x\in(1,+\infty)$ 时, $C$ 为何值?
+又设 $(a,b)$ 是不包含 $x=1$ 的任意一个区间. 证明 $f(x)=C$ 对一切 $x\in(a,b)$ 成立, $C$ 为常数. 令 $(a,b)=(-\infty,1)$, 试证这时 $C=\fr\pi4$. 又问: 当 $x\in(1,+\infty)$ 时, $C$ 为何值?
 
 ## 3.2-1
 
 求下列未定式的极限:
 
-(1) $\lim_{x\to0}\frac{\ln(\cos{}ax)}{\ln(\cos{}bx)}$ ($a\ne0$, $b\ne0$);
+(1) $\lim_{x\to0}\fr{\ln(\cos{}ax)}{\ln(\cos{}bx)}$ ($a\ne0$, $b\ne0$);
 
-(2) $\lim_{x\to0}\frac{a^x-1}{x}$ ($a>0$);
+(2) $\lim_{x\to0}\fr{a^x-1}{x}$ ($a>0$);
 
-(3) $\lim_{x\to0}\frac{\tan{}x-x}{x-\arcsin{}x}$;
+(3) $\lim_{x\to0}\fr{\tan{}x-x}{x-\arcsin{}x}$;
 
 (4) $\lim_{x\to0+}x^x$;
 
 (5) $\lim_{x\to0+}x\ln{}x$;
 
-(6) $\lim_{x\to0+}\frac{\ln(\sin{}x)}{x^2}$;
+(6) $\lim_{x\to0+}\fr{\ln(\sin{}x)}{x^2}$;
 
 (7) $\lim_{x\to0+}(\sin{}x)^{\sin{}x}$.
 
 ## 3.2-2
 
-若 $\lim_{x\to{}a}\frac{f'(x)}{g'(x)}$ 不存在, 能否说明 $\lim_{x\to{}a}\frac{f(x)}{g(x)}$ 也不存在? 试考察 $f(x)=x^2\sin\frac1x$ 及 $g(x)=x$ 在 $x\to0$ 时的情况.
+若 $\lim_{x\to{}a}\fr{f'(x)}{g'(x)}$ 不存在, 能否说明 $\lim_{x\to{}a}\fr{f(x)}{g(x)}$ 也不存在? 试考察 $f(x)=x^2\sin\fr1x$ 及 $g(x)=x$ 在 $x\to0$ 时的情况.
 
 ## 3.2-4
 
 设 $y=f(x)$ 在 $a$ 点有二阶导数, 并令
 
 $$
-T(x)=f(a)+f'(a)\Delta{}x+\frac{f''(a)}2(\Delta{}x)^2,
+T(x)=f(a)+f'(a)\Delta{}x+\fr{f''(a)}2(\Delta{}x)^2,
 $$
 
 其中 $\Delta{}x=x-a$. 证明: 函数 $g(x)=f(x)-T(x)$ 满足 $g(a)=0$, $g'(a)=0$, $g''(a)=0$, 且 $f(x)=T(x)+o((\Delta{}x)^2)$ ($x\to{}a$).
 
 ## 3.2-6
 
-设 $c$ 为常数, 问 $c$ 为何值时, 有 $\lim_{x\to\infty}(\frac{x+c}{x-c})^x=e^2$.
+设 $c$ 为常数, 问 $c$ 为何值时, 有 $\lim_{x\to\infty}(\fr{x+c}{x-c})^x=e^2$.
 
 ## 3.3-1-1
 

@@ -12,7 +12,7 @@
 
 利用凸函数概念证明下列不等式:
 
-(1) 设 $a>0$, $b>0$, 证明 $2\arctan\frac{a+b}2\ge\arctan{}a+\arctan{}b$;
+(1) 设 $a>0$, $b>0$, 证明 $2\arctan\fr{a+b}2\ge\arctan{}a+\arctan{}b$;
 
 (2) 若 $a,b,c$ 均为正数, 证明 $a^\alpha{}b^\beta{}c^\gamma\le\alpha{}a+\beta{}b+\gamma{}c$, 其中 $\alpha+\beta+\gamma=1$, $\alpha,\beta,\gamma>0$.
 
@@ -30,7 +30,7 @@
 
 ## 3.5-7-1
 
-作函数 $y=\frac{(x+1)^3}{(x-1)^2}$ 的图形.
+作函数 $y=\fr{(x+1)^3}{(x-1)^2}$ 的图形.
 
 ## 3.5-7-2
 
@@ -42,28 +42,28 @@
 
 ## 4.1-1-1
 
-求不定积分 $\int(x^3+4)\,\mathrm{d}x$.
+求不定积分 $\int(x^3+4)\,\rm{d}x$.
 
 ## 4.1-1-4
 
-求不定积分 $\int\tan^2x\,\mathrm{d}x$.
+求不定积分 $\int\tan^2x\,\rm{d}x$.
 
 ## 4.1-1-6
 
-求不定积分 $\int(3^x-4^{-x})^2\,\mathrm{d}x$.
+求不定积分 $\int(3^x-4^{-x})^2\,\rm{d}x$.
 
 ## 4.1-1-8
 
-求不定积分 $\int\frac{x^2}{1+x^2}\,\mathrm{d}x$.
+求不定积分 $\int\fr{x^2}{1+x^2}\,\rm{d}x$.
 
 ## 4.1-1-10
 
-求不定积分 $\int(a\,\mathrm{sh}\,x+b\,\mathrm{ch}\,x)\,\mathrm{d}x$.
+求不定积分 $\int(a\,\rm{sh}\,x+b\,\rm{ch}\,x)\,\rm{d}x$.
 
 ## 4.1-1-11
 
-求不定积分 $\int\frac1{\sin^2x\cos^2x}\,\mathrm{d}x$.
+求不定积分 $\int\fr1{\sin^2x\cos^2x}\,\rm{d}x$.
 
 ## 4.1-1-12
 
-求不定积分 $\int\sin^2\frac{x}2\,\mathrm{d}x$.
+求不定积分 $\int\sin^2\fr{x}2\,\rm{d}x$.

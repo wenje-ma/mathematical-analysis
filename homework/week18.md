@@ -6,55 +6,55 @@
 
 ## 10.2-7
 
-若 $\sum{}a_n^2$ 与 $\sum{}b_n^2$ 都收敛, 证明下列级数均收敛: $\sum\lvert{}a_nb_n\rvert$; $\sum(a_n+b_n)^2$; $\sum\frac{\lvert{}a_n\rvert}{n}$.
+若 $\sum{}a_n^2$ 与 $\sum{}b_n^2$ 都收敛, 证明下列级数均收敛: $\sum\lv{}a_nb_n\rv$; $\sum(a_n+b_n)^2$; $\sum\fr{\lv{}a_n\rv}{n}$.
 
 ## 10.3-2
 
-证明: $\sum_{n=1}^\infty\frac{\cos{}nx}{n^p}$ ($0<{}x<2\pi$) 当 $p>1$ 时绝对收敛, 当 $0<{}p\le1$ 时条件收敛.
+证明: $\sum_{n=1}^\infty\fr{\cos{}nx}{n^p}$ ($0<{}x<2\pi$) 当 $p>1$ 时绝对收敛, 当 $0<{}p\le1$ 时条件收敛.
 
 ## 10.3-4
 
-证明 Dirichlet 级数 $\sum\frac{a_n}{n^x}$ 的收敛域为半无限区间.
+证明 Dirichlet 级数 $\sum\fr{a_n}{n^x}$ 的收敛域为半无限区间.
 
 ## 10.3-5
 
-设 $h_n=\sum_{k=1}^n\frac1k$, $S_n=\sum_{k=1}^n\frac{(-1)^{k-1}}k$. (1) 证明 $S_{2n}=h_{2n}-h_n$; (2) 利用 $h_n-\ln{}n\to\gamma$ 证明 $S_{2n}\to\ln2$; (3) 证明 $\sum\frac{(-1)^{n-1}}n=\ln2$.
+设 $h_n=\sum_{k=1}^n\fr1k$, $S_n=\sum_{k=1}^n\fr{(-1)^{k-1}}k$. (1) 证明 $S_{2n}=h_{2n}-h_n$; (2) 利用 $h_n-\ln{}n\to\gamma$ 证明 $S_{2n}\to\ln2$; (3) 证明 $\sum\fr{(-1)^{n-1}}n=\ln2$.
 
 ## 10.4-1-2
 
-讨论 $\prod_{n=2}^\infty\sqrt{\frac{n^2+1}{n^2-1}}$ 的收敛性.
+讨论 $\prod_{n=2}^\infty\sqrt{\fr{n^2+1}{n^2-1}}$ 的收敛性.
 
 ## 10.4-1-4
 
-讨论 $\prod_{n=1}^\infty(1+\frac{x^n}{2^n})$ 的收敛性.
+讨论 $\prod_{n=1}^\infty(1+\fr{x^n}{2^n})$ 的收敛性.
 
 ## 10.4-1-6
 
-讨论 $\prod_{n=1}^\infty\cos\frac1n$ 的收敛性.
+讨论 $\prod_{n=1}^\infty\cos\fr1n$ 的收敛性.
 
 ## 10.4-1-8
 
-讨论 $\prod_{n=1}^\infty(1+\frac1{\sqrt{n}})$ 的收敛性.
+讨论 $\prod_{n=1}^\infty(1+\fr1{\sqrt{n}})$ 的收敛性.
 
 ## 10.4-2
 
-设 $0<\alpha_n<\frac\pi2$, $\sum\alpha_n^2$ 收敛, 证明 $\prod\cos\alpha_n$ 收敛.
+设 $0<\alpha_n<\fr\pi2$, $\sum\alpha_n^2$ 收敛, 证明 $\prod\cos\alpha_n$ 收敛.
 
 ## 10.4-3
 
-设 $\lvert\alpha_n\rvert<\frac\pi4$, $\sum\lvert\alpha_n\rvert$ 收敛, 证明 $\prod\tan(\frac\pi4+\alpha_n)$ 绝对收敛.
+设 $\lv\alpha_n\rv<\fr\pi4$, $\sum\lv\alpha_n\rv$ 收敛, 证明 $\prod\tan(\fr\pi4+\alpha_n)$ 绝对收敛.
 
 ## 10.4-5
 
-证明: 若 $\prod(1+\lvert\alpha_n\rvert)$ 收敛, 则 $\prod(1+\alpha_n)$ 收敛.
+证明: 若 $\prod(1+\lv\alpha_n\rv)$ 收敛, 则 $\prod(1+\alpha_n)$ 收敛.
 
 ## 11.1-1-1
 
-讨论 $f_n(x)=\frac1{1+nx}$ 在 $(0,1)$ 上的一致收敛性.
+讨论 $f_n(x)=\fr1{1+nx}$ 在 $(0,1)$ 上的一致收敛性.
 
 ## 11.1-1-3
 
-讨论 $f_n(x)=\frac{\sin(nx+n)}n$ 在 $\mathbb{R}$ 上的一致收敛性.
+讨论 $f_n(x)=\fr{\sin(nx+n)}n$ 在 $\bb{R}$ 上的一致收敛性.
 
 ## 11.1-1-5
 

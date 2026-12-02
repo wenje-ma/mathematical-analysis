@@ -18,19 +18,19 @@
 
 ## 2.3-5-1
 
-填空: $\mathrm{d}()=x^n\mathrm{d}x$.
+填空: $\rm{d}()=x^n\rm{d}x$.
 
 ## 2.3-5-3
 
-填空: $\mathrm{d}()=(e^x+\sin2x)\mathrm{d}x$.
+填空: $\rm{d}()=(e^x+\sin2x)\rm{d}x$.
 
 ## 2.3-5-5
 
-填空: $\mathrm{d}()=\frac{\sin{}x}{\cos{}x}\mathrm{d}x$.
+填空: $\rm{d}()=\fr{\sin{}x}{\cos{}x}\rm{d}x$.
 
 ## 2.3-6
 
-计算 $\tan(\frac\pi4+0.01)$ 的近似值.
+计算 $\tan(\fr\pi4+0.01)$ 的近似值.
 
 ## 2.4-1
 
@@ -52,11 +52,11 @@ $$
 
 ## 2.4-6
 
-设 $y=\frac{ax+b}{cx+d}$, 其中 $ad-bc=1$. 证明:
+设 $y=\fr{ax+b}{cx+d}$, 其中 $ad-bc=1$. 证明:
 
-(1) $y'=\frac1{(cx+d)^2}$;
+(1) $y'=\fr1{(cx+d)^2}$;
 
-(2) $y^{(n)}=(-1)^{n+1}\cdot\frac{n!\,c^{n-1}}{(cx+d)^{n+1}}$.
+(2) $y^{(n)}=(-1)^{n+1}\cdot\fr{n!\,c^{n-1}}{(cx+d)^{n+1}}$.
 
 ## 2.4-7
 
@@ -76,15 +76,15 @@ $$
 
 ## 2.5-1-2
 
-求下列参变量函数的导数 $\frac{\mathrm{d}y}{\mathrm{d}x}$: $\begin{cases}x=t\ln{}t,\\y=e^t.\end{cases}$
+求下列参变量函数的导数 $\fr{\rm{d}y}{\rm{d}x}$: $\begin{cases}x=t\ln{}t,\\y=e^t.\end{cases}$
 
 ## 2.5-1-4
 
-求下列参变量函数的导数 $\frac{\mathrm{d}y}{\mathrm{d}x}$: $\begin{cases}x=\cos^4t,\\y=\sin^4t.\end{cases}$
+求下列参变量函数的导数 $\fr{\rm{d}y}{\rm{d}x}$: $\begin{cases}x=\cos^4t,\\y=\sin^4t.\end{cases}$
 
 ## 2.5-3
 
-设曲线方程为 $\begin{cases}x=1-t^2,\\y=t-t^2.\end{cases}$ 求在 $t=1$ 及 $t=\frac{\sqrt2}2$ 时曲线的切线方程.
+设曲线方程为 $\begin{cases}x=1-t^2,\\y=t-t^2.\end{cases}$ 求在 $t=1$ 及 $t=\fr{\sqrt2}2$ 时曲线的切线方程.
 
 ## 2.5-4
 
@@ -94,4 +94,4 @@ $$
 \Delta{}x=\varphi(t_0+\Delta{}t)-\varphi(t_0),\quad\Delta{}y=\psi(t_0+\Delta{}t)-\psi(t_0).
 $$
 
-试证明 $\lim_{\Delta{}t\to0}\frac{\Delta{}y}{\Delta{}x}=\frac{\psi'(t_0)}{\varphi'(t_0)}$.
+试证明 $\lim_{\Delta{}t\to0}\fr{\Delta{}y}{\Delta{}x}=\fr{\psi'(t_0)}{\varphi'(t_0)}$.
