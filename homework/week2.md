@@ -5,20 +5,20 @@
 求极限:
 
 $$
-\lim_{n\to\infty}(\sqrt[n]{1}+\sqrt[n]{2}+\cd+\sqrt[n]{100}).
+\lim_{n\to\infty}(\sqrt[n]{1}+\sqrt[n]{2}+\cdots+\sqrt[n]{100}).
 $$
 
 ## 1.3-2-4
 
-求极限: $\lim_{n\to\infty}\fr{\fr12+\fr1{2^2}+\cd+\fr1{2^n}}{\fr13+\fr1{3^2}+\cd+\fr1{3^n}}$.
+求极限: $\lim_{n\to\infty}\frac{\frac12+\frac1{2^2}+\cdots+\frac1{2^n}}{\frac13+\frac1{3^2}+\cdots+\frac1{3^n}}$.
 
 ## 1.3-2-6
 
-求极限: $\lim_{n\to\infty}\fr{n^3+3n^2-100}{4n^3-n+2}$.
+求极限: $\lim_{n\to\infty}\frac{n^3+3n^2-100}{4n^3-n+2}$.
 
 ## 1.3-2-8
 
-求极限: $\lim_{n\to\infty}(1+\fr1n)^{-2n}$.
+求极限: $\lim_{n\to\infty}(1+\frac1n)^{-2n}$.
 
 ## 1.3-2-10
 
@@ -42,11 +42,11 @@ $$
 
 ## 1.3-4
 
-设 $\lim_{n\to\infty}a_n=l$, 证明: $\lim_{n\to\infty}\lv{}a_n\rv=\lv{}l\rv$.
+设 $\lim_{n\to\infty}a_n=l$, 证明: $\lim_{n\to\infty}\lvert{}a_n\rvert=\lvert{}l\rvert$.
 
 ## 1.3-5
 
-令 $x_1>\sqrt2$, $x_{n+1}=\fr12(x_n+\fr2{x_n})$, $n=1,2,\cd$. 证明:
+令 $x_1>\sqrt2$, $x_{n+1}=\frac12(x_n+\frac2{x_n})$, $n=1,2,\cdots$. 证明:
 
 (1) $x_n\ge\sqrt2$;
 
@@ -58,20 +58,20 @@ $$
 
 求下列极限:
 
-(1) $\lim_{n\to\infty}(1+\fr1{n+1})^{n-1}$;
+(1) $\lim_{n\to\infty}(1+\frac1{n+1})^{n-1}$;
 
-(2) $\lim_{n\to\infty}(1-\fr1{n^2})^{n^2+1}$;
+(2) $\lim_{n\to\infty}(1-\frac1{n^2})^{n^2+1}$;
 
-(3) $\lim_{n\to\infty}(1+\fr3{3n+1})^n$;
+(3) $\lim_{n\to\infty}(1+\frac3{3n+1})^n$;
 
-(4) $\lim_{n\to\infty}(\fr{n+3}{n+1})^{n+1}$.
+(4) $\lim_{n\to\infty}(\frac{n+3}{n+1})^{n+1}$.
 
 ## 1.4-3-2
 
 利用单调有界序列有极限, 证明序列
 
 $$
-a_n=\fr1{n+1}+\fr1{n+2}+\cd+\fr1{2n}
+a_n=\frac1{n+1}+\frac1{n+2}+\cdots+\frac1{2n}
 $$
 
 的极限存在.
@@ -83,17 +83,17 @@ $$
 (1)
 
 $$
-(n+1)a^n<\fr{b^{n+1}-a^{n+1}}{b-a}<(n+1)b^n;
+(n+1)a^n<\frac{b^{n+1}-a^{n+1}}{b-a}<(n+1)b^n;
 $$
 
-(2) 令 $a=1+\fr1{n+1}$, $b=1+\fr1n$, 由上式推出 $(1+\fr1n)^n$ 严格递增, $(1+\fr1n)^{n+1}$ 严格递减.
+(2) 令 $a=1+\frac1{n+1}$, $b=1+\frac1n$, 由上式推出 $(1+\frac1n)^n$ 严格递增, $(1+\frac1n)^{n+1}$ 严格递减.
 
 ## 1.4-5
 
 证明
 
 $$
-(1+\fr1n)^n<{}e<(1+\fr1n)^{n+1},\quad{}n=1,2,\cd.
+(1+\frac1n)^n<{}e<(1+\frac1n)^{n+1},\quad{}n=1,2,\cdots.
 $$
 
 ## 1.4-6
@@ -105,7 +105,7 @@ $$
 证明
 
 $$
-e=\lim_{n\to\infty}(1+1+\fr1{2!}+\cd+\fr1{n!}).
+e=\lim_{n\to\infty}(1+1+\frac1{2!}+\cdots+\frac1{n!}).
 $$
 
 ## 1.4-10
@@ -114,4 +114,4 @@ $$
 
 ## 1.4-14
 
-设有两个序列 $\{a_n\}$ 与 $\{b_n\}$, 其中 $\{a_n\}$ 为无穷小量, 而 $\{b_n\}$ 为有界序列, 即存在正数 $M$ 使得 $\lv{}b_n\rv\le{}M$ 对一切 $n$ 成立. 证明 $\lim_{n\to\infty}a_nb_n=0$.
+设有两个序列 $\{a_n\}$ 与 $\{b_n\}$, 其中 $\{a_n\}$ 为无穷小量, 而 $\{b_n\}$ 为有界序列, 即存在正数 $M$ 使得 $\lvert{}b_n\rvert\le{}M$ 对一切 $n$ 成立. 证明 $\lim_{n\to\infty}a_nb_n=0$.

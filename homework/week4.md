@@ -5,37 +5,37 @@
 求出常数 $a$ 与 $b$, 使
 
 $$
-\lim_{x\to+\infty}[\fr{x^2+1}{x+1}-(ax+b)]=0.
+\lim_{x\to+\infty}[\frac{x^2+1}{x+1}-(ax+b)]=0.
 $$
 
 试说明几何意义.
 
 ## 1.6-7
 
-证明 $\lim_{x\to+\infty}(1+\fr1x)^{x^2}=+\infty$.
+证明 $\lim_{x\to+\infty}(1+\frac1x)^{x^2}=+\infty$.
 
 ## 1.6-9
 
-设 $\lim_{x\to+\infty}\fr{f(x)}x=0$, 且 $f(x)>0$ ($x>0$). 证明 $\lim_{x\to+\infty}(1+\fr1x)^{f(x)}=1$.
+设 $\lim_{x\to+\infty}\frac{f(x)}x=0$, 且 $f(x)>0$ ($x>0$). 证明 $\lim_{x\to+\infty}(1+\frac1x)^{f(x)}=1$.
 
 ## 1.6-10
 
-设 $y=D(x)$ 为 Dirichlet 函数. 证明: 对于任意一点 $a\in\bb{R}$, 极限 $\lim_{x\to{}a}D(x)$ 不存在.
+设 $y=D(x)$ 为 Dirichlet 函数. 证明: 对于任意一点 $a\in\mathbb{R}$, 极限 $\lim_{x\to{}a}D(x)$ 不存在.
 
 ## 1.6-11
 
-求极限: $\lim_{x\to+\infty}\fr{(\ln{}x)^5}{x}$.
+求极限: $\lim_{x\to+\infty}\frac{(\ln{}x)^5}{x}$.
 
 ## 1.7-1
 
 指出下列函数的间断点及其类型:
 
-(1) $y=\op{sgn}(\sin{}x)$;
+(1) $y=\operatorname{sgn}(\sin{}x)$;
 
 (2)
 
 $$
-y=f(x)=\begin{cases}x^2e^x,&x>0,\\sin\fr{\pi}{1+x^2},&x<0,\\1,&x=0;\end{cases}
+y=f(x)=\begin{cases}x^2e^x,&x>0,\\sin\frac{\pi}{1+x^2},&x<0,\\1,&x=0;\end{cases}
 $$
 
 (3) $y=\cos\{(x-[x])\pi\}$;
@@ -43,12 +43,12 @@ $$
 (4)
 
 $$
-y=f(x)=\begin{cases}e^{\sin\fr1x},&x\ne0,\\0,&x=0.\end{cases}
+y=f(x)=\begin{cases}e^{\sin\frac1x},&x\ne0,\\0,&x=0.\end{cases}
 $$
 
 ## 1.7-2-2
 
-试用 $\ep$-$\delta$ 语言证明: 若 $y=f(x)$ 在 $a$ 点连续, 则 $y=\lv{}f(x)\rv$ 在 $a$ 点连续.
+试用 $\varepsilon$-$\delta$ 语言证明: 若 $y=f(x)$ 在 $a$ 点连续, 则 $y=\lvert{}f(x)\rvert$ 在 $a$ 点连续.
 
 ## 1.7-3
 
@@ -56,13 +56,13 @@ $$
 
 (1) $\lim_{x\to0}\cos(\sqrt{1+x^2}-1)$;
 
-(2) $\lim_{x\to0}e^{\fr{\sin{}x}{\sin2x}}$;
+(2) $\lim_{x\to0}e^{\frac{\sin{}x}{\sin2x}}$;
 
-(3) $\lim_{x\to\infty}\arctan\fr{\sqrt{x^4+2}}{1+x^2}$;
+(3) $\lim_{x\to\infty}\arctan\frac{\sqrt{x^4+2}}{1+x^2}$;
 
 (4) $\lim_{x\to5}x^{\sqrt{x}}$;
 
-(5) $\lim_{x\to\infty}(1+\fr1x+\fr1{x^2})^{x+\sqrt{x}}$.
+(5) $\lim_{x\to\infty}(1+\frac1x+\frac1{x^2})^{x+\sqrt{x}}$.
 
 ## 1.7-4
 
@@ -74,14 +74,14 @@ $$
 
 ## 1.7-5
 
-设 $y=f(x)$ 及 $y=g(x)$ 在实数域 $\bb{R}$ 中有定义且连续. 假定 $f(x)=g(x)$ 对一切 $x\in\bb{Q}$ 成立, 试证明 $f(x)\equiv{}g(x)$ 对一切 $x\in\bb{R}$ 成立.
+设 $y=f(x)$ 及 $y=g(x)$ 在实数域 $\mathbb{R}$ 中有定义且连续. 假定 $f(x)=g(x)$ 对一切 $x\in\mathbb{Q}$ 成立, 试证明 $f(x)\equiv{}g(x)$ 对一切 $x\in\mathbb{R}$ 成立.
 
 ## 1.7-6
 
 设 $t_1$ 与 $t_2$ 是任意两个实数. 请在不利用公式 $e^{t_1+t_2}=e^{t_1}\cdot{}e^{t_2}$ 的条件下, 证明下列极限等式:
 
 $$
-\lim_{x\to\infty}[(1+\fr{t_1}{x})(1+\fr{t_2}{x})]^x=e^{t_1+t_2}.
+\lim_{x\to\infty}[(1+\frac{t_1}{x})(1+\frac{t_2}{x})]^x=e^{t_1+t_2}.
 $$
 
 ## 1.8-2
@@ -89,7 +89,7 @@ $$
 设 $y=f(x)$ 在 $(a,b)$ 上连续. 又设 $x_1,x_2,x_3$ 为 $(a,b)$ 中三点, $x_1<{}x_2<{}x_3$. 令
 
 $$
-\eta=\fr13[f(x_1)+f(x_2)+f(x_3)].
+\eta=\frac13[f(x_1)+f(x_2)+f(x_3)].
 $$
 
 证明: 在 $[x_1,x_3]$ 中存在一点 $\xi$, 使得 $f(\xi)=\eta$.
@@ -107,7 +107,7 @@ $$
 设 $y=f(x)$ 在 $(a,b)$ 中连续. 又设 $x_1,x_2\in(a,b)$, $x_1<{}x_2$, $m_1>0$, $m_2>0$. 证明: 存在一点 $\xi\in(a,b)$, 使得
 
 $$
-f(\xi)=\fr{m_1f(x_1)+m_2f(x_2)}{m_1+m_2}.
+f(\xi)=\frac{m_1f(x_1)+m_2f(x_2)}{m_1+m_2}.
 $$
 
 ## 1.8-6

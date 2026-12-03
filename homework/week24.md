@@ -6,7 +6,7 @@
 
 ## 13.1-2
 
-证明 Cauchy-Schwarz 不等式: $\lv\lang{}f,g\rang\rv\le\lv{}f\rv\cdot\lv{}g\rv$.
+证明 Cauchy-Schwarz 不等式: $\lvert\lang{}f,g\rang\rvert\le\lvert{}f\rvert\cdot\lvert{}g\rvert$.
 
 ## 13.1-3
 
@@ -34,28 +34,28 @@
 
 ## 13.3-1
 
-证明: 当 $0<{}x<\pi$ 时 $1=\fr12+\fr2\pi\sum_{n=0}^\infty\fr{\sin(2n+1)x}{2n+1}$, 并推出 $\fr\pi4=\sum_{n=0}^\infty\fr{(-1)^n}{2n+1}$.
+证明: 当 $0<{}x<\pi$ 时 $1=\frac12+\frac2\pi\sum_{n=0}^\infty\frac{\sin(2n+1)x}{2n+1}$, 并推出 $\frac\pi4=\sum_{n=0}^\infty\frac{(-1)^n}{2n+1}$.
 
 ## 13.3-3
 
-求 $f(x)=(\pi-\lv{}x\rv)^2$ 的 Fourier 级数, 并求 $\sum\fr1{n^2}$ 与 $\sum\fr1{n^4}$.
+求 $f(x)=(\pi-\lvert{}x\rvert)^2$ 的 Fourier 级数, 并求 $\sum\frac1{n^2}$ 与 $\sum\frac1{n^4}$.
 
 ## 13.3-4
 
-利用 $f(x)=x^2$ ($\lv{}x\rv\le\pi$) 的 Fourier 级数求 $\sum\fr{(-1)^{n+1}}{n^2}$ 及 $\sum\fr1{n^2}$.
+利用 $f(x)=x^2$ ($\lvert{}x\rvert\le\pi$) 的 Fourier 级数求 $\sum\frac{(-1)^{n+1}}{n^2}$ 及 $\sum\frac1{n^2}$.
 
 ## 13.4-1
 
-证明 $\sum\fr{a_n}{n}$ 及 $\sum\fr{b_n}{n}$ 收敛.
+证明 $\sum\frac{a_n}{n}$ 及 $\sum\frac{b_n}{n}$ 收敛.
 
 ## 13.4-2
 
-说明 $\fr{a_0}2+\sum\fr1{\ln{}n\cdot\ln\ln{}n}\cos{}nx$ 处处收敛但不是任何可积函数的 Fourier 级数.
+说明 $\frac{a_0}2+\sum\frac1{\ln{}n\cdot\ln\ln{}n}\cos{}nx$ 处处收敛但不是任何可积函数的 Fourier 级数.
 
 ## 13.4-5
 
-利用 $f(x)=x^2$ 的 Parseval 等式求 $\sum\fr1{n^4}$.
+利用 $f(x)=x^2$ 的 Parseval 等式求 $\sum\frac1{n^4}$.
 
 ## 13.4-7
 
-利用 $f(x)=\lv{}x\rv$ 的 Parseval 等式求 $\sum\fr1{(2n-1)^4}$.
+利用 $f(x)=\lvert{}x\rvert$ 的 Parseval 等式求 $\sum\frac1{(2n-1)^4}$.

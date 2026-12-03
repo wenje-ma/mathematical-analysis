@@ -14,7 +14,7 @@
 
 ## 5.2-1
 
-利用序列 Cauchy 收敛原理证明: 若 $\{a_n\}$ 收敛, 则 $\{\lv{}a_n\rv\}$ 收敛.
+利用序列 Cauchy 收敛原理证明: 若 $\{a_n\}$ 收敛, 则 $\{\lvert{}a_n\rvert\}$ 收敛.
 
 ## 5.2-2
 
@@ -28,7 +28,7 @@
 
 求上下极限:
 
-(1) $\varlimsup_{x\to0}\sin\fr1x$ 及 $\varliminf_{x\to0}\sin\fr1x$;
+(1) $\varlimsup_{x\to0}\sin\frac1x$ 及 $\varliminf_{x\to0}\sin\frac1x$;
 
 (2) $\varlimsup_{x\to\infty}\sin{}x$ 及 $\varliminf_{x\to\infty}\sin{}x$.
 
@@ -36,9 +36,9 @@
 
 由 Cauchy 收敛原理证明下列序列收敛:
 
-(1) $a_n=1-\fr12+\fr13-\cd+(-1)^{n-1}\fr1n$;
+(1) $a_n=1-\frac12+\frac13-\cdots+(-1)^{n-1}\frac1n$;
 
-(2) $a_n=\fr{\sin1}{1!}+\fr{\sin2}{2!}+\cd+\fr{\sin{}n}{n!}$.
+(2) $a_n=\frac{\sin1}{1!}+\frac{\sin2}{2!}+\cdots+\frac{\sin{}n}{n!}$.
 
 ## 5.2-7
 
@@ -54,31 +54,31 @@
 
 ## 5.3-2
 
-设 $f(x)=\fr1x$ ($0<{}x<1$). 直接从定义出发, 证明 $f$ 在 $(0,1)$ 中不一致连续.
+设 $f(x)=\frac1x$ ($0<{}x<1$). 直接从定义出发, 证明 $f$ 在 $(0,1)$ 中不一致连续.
 
 ## 5.3-3
 
-设集合 $E=\{\fr1n:n=1,2,\cd\}$. 试构造 $E$ 的一个开覆盖, 但不能从中选出有限个元素覆盖住 $E$.
+设集合 $E=\{\frac1n:n=1,2,\cdots\}$. 试构造 $E$ 的一个开覆盖, 但不能从中选出有限个元素覆盖住 $E$.
 
 ## 5.3-4
 
-证明: 对集合 $E=\{\fr1n\}\cup\{0\}$, 其任意开覆盖都存在有限子覆盖.
+证明: 对集合 $E=\{\frac1n\}\cup\{0\}$, 其任意开覆盖都存在有限子覆盖.
 
 ## 5.3-5
 
-证明: $y=\sin{}x$ 在 $\bb{R}$ 上一致连续.
+证明: $y=\sin{}x$ 在 $\mathbb{R}$ 上一致连续.
 
 ## 5.3-6
 
-证明: $y=\cos{}x$ 在 $\bb{R}$ 上一致连续.
+证明: $y=\cos{}x$ 在 $\mathbb{R}$ 上一致连续.
 
 ## 5.3-7
 
-证明: $y=\sin3x+5x+1$ 在 $\bb{R}$ 上一致连续.
+证明: $y=\sin3x+5x+1$ 在 $\mathbb{R}$ 上一致连续.
 
 ## 5.3-8
 
-设 $f$ 在 $(a,b)$ 中满足 $\lv{}f(x_1)-f(x_2)\rv\le{}H\lv{}x_1-x_2\rv^\alpha$ ($0<\alpha\le1$). 证明:
+设 $f$ 在 $(a,b)$ 中满足 $\lvert{}f(x_1)-f(x_2)\rvert\le{}H\lvert{}x_1-x_2\rvert^\alpha$ ($0<\alpha\le1$). 证明:
 
 (1) Hölder 连续的函数必一致连续;
 

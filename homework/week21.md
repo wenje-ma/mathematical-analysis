@@ -2,60 +2,60 @@
 
 ## 11.4-2
 
-证明 $\sum_{n=0}^\infty\fr{x^n}{(n+1)!}=\fr1x(e^x-1)$, 并推出 $\sum_{n=1}^\infty\fr{n}{(n+1)!}=1$.
+证明 $\sum_{n=0}^\infty\frac{x^n}{(n+1)!}=\frac1x(e^x-1)$, 并推出 $\sum_{n=1}^\infty\frac{n}{(n+1)!}=1$.
 
 ## 11.4-3
 
-证明 $\sum_{n=1}^\infty\fr{n}{(n+2)!}=3-e$.
+证明 $\sum_{n=1}^\infty\frac{n}{(n+2)!}=3-e$.
 
 ## 12.1-1-1
 
-判别 $\int_1^{+\infty}\fr{\ln{}x}{x^2}\rm{d}x$ 是否收敛, 若收敛求其值.
+判别 $\int_1^{+\infty}\frac{\ln{}x}{x^2}\mathrm{d}x$ 是否收敛, 若收敛求其值.
 
 ## 12.1-1-2
 
-判别 $\int_1^{+\infty}e^{-ax}\rm{d}x$ ($a>0$).
+判别 $\int_1^{+\infty}e^{-ax}\mathrm{d}x$ ($a>0$).
 
 ## 12.1-1-3
 
-判别 $\int_0^{+\infty}\fr{\rm{d}x}{1+x^2}$.
+判别 $\int_0^{+\infty}\frac{\mathrm{d}x}{1+x^2}$.
 
 ## 12.1-1-4
 
-判别 $\int_0^{+\infty}xe^{-x}\rm{d}x$.
+判别 $\int_0^{+\infty}xe^{-x}\mathrm{d}x$.
 
 ## 12.1-2-1
 
-讨论 $\int_1^{+\infty}\fr{\sin{}x}{x^p}\rm{d}x$ 的绝对收敛性与条件收敛性.
+讨论 $\int_1^{+\infty}\frac{\sin{}x}{x^p}\mathrm{d}x$ 的绝对收敛性与条件收敛性.
 
 ## 12.1-2-3
 
-讨论 $\int_1^{+\infty}\fr{\sqrt{x}\cos{}x}{x+3}\rm{d}x$.
+讨论 $\int_1^{+\infty}\frac{\sqrt{x}\cos{}x}{x+3}\mathrm{d}x$.
 
 ## 12.1-2-5
 
-讨论 $\int_0^{+\infty}\sin{}x^2\rm{d}x$.
+讨论 $\int_0^{+\infty}\sin{}x^2\mathrm{d}x$.
 
 ## 12.1-3
 
-证明 $I_1(x)=\int_0^{+\infty}e^{-xt}\sin{}t\rm{d}t$ 与 $I_2(x)=\int_0^{+\infty}e^{-xt}\cos{}t\rm{d}t$ 绝对收敛并求值.
+证明 $I_1(x)=\int_0^{+\infty}e^{-xt}\sin{}t\mathrm{d}t$ 与 $I_2(x)=\int_0^{+\infty}e^{-xt}\cos{}t\mathrm{d}t$ 绝对收敛并求值.
 
 ## 12.1-4
 
-证明 $\int_{-\infty}^{+\infty}f(-x)\rm{d}x=\int_{-\infty}^{+\infty}f(x)\rm{d}x$ 及 $\int_{-\infty}^{+\infty}f(x+a)\rm{d}x=\int_{-\infty}^{+\infty}f(x)\rm{d}x$.
+证明 $\int_{-\infty}^{+\infty}f(-x)\mathrm{d}x=\int_{-\infty}^{+\infty}f(x)\mathrm{d}x$ 及 $\int_{-\infty}^{+\infty}f(x+a)\mathrm{d}x=\int_{-\infty}^{+\infty}f(x)\mathrm{d}x$.
 
 ## 12.1-5
 
-设 $a_n=\int_n^{n+1}f(x)\rm{d}x$. 证明 $\int_1^{+\infty}f(x)\rm{d}x$ 收敛当且仅当 $\sum{}a_n$ 收敛.
+设 $a_n=\int_n^{n+1}f(x)\mathrm{d}x$. 证明 $\int_1^{+\infty}f(x)\mathrm{d}x$ 收敛当且仅当 $\sum{}a_n$ 收敛.
 
 ## 12.2-1-1
 
-判断 $\int_0^1\ln{}x\rm{d}x$ 的收敛性.
+判断 $\int_0^1\ln{}x\mathrm{d}x$ 的收敛性.
 
 ## 12.2-1-3
 
-判断 $\int_{-1}^1\fr{\rm{d}x}{\sqrt{1-x^2}}$.
+判断 $\int_{-1}^1\frac{\mathrm{d}x}{\sqrt{1-x^2}}$.
 
 ## 12.2-1-5
 
-判断 $\int_0^1\fr{\rm{d}x}{x\ln^2x}$.
+判断 $\int_0^1\frac{\mathrm{d}x}{x\ln^2x}$.
